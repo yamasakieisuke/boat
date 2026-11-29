@@ -12,48 +12,48 @@
       "top3_pct": 80.0
     },
     "2": {
-      "races": 50,
-      "1st_pct": 8.0,
-      "2nd_pct": 26.0,
-      "3rd_pct": 16.0,
-      "4th_pct": 18.0,
-      "5th_pct": 20.0,
-      "6th_pct": 12.0,
-      "top2_pct": 34.0,
+      "races": 52,
+      "1st_pct": 7.7,
+      "2nd_pct": 25.0,
+      "3rd_pct": 17.3,
+      "4th_pct": 19.2,
+      "5th_pct": 19.2,
+      "6th_pct": 11.5,
+      "top2_pct": 32.7,
       "top3_pct": 50.0
     },
     "3": {
-      "races": 54,
-      "1st_pct": 5.6,
-      "2nd_pct": 16.7,
-      "3rd_pct": 20.4,
-      "4th_pct": 24.1,
-      "5th_pct": 14.8,
-      "6th_pct": 18.5,
-      "top2_pct": 22.2,
-      "top3_pct": 42.6
+      "races": 55,
+      "1st_pct": 5.5,
+      "2nd_pct": 16.4,
+      "3rd_pct": 20.0,
+      "4th_pct": 23.6,
+      "5th_pct": 16.4,
+      "6th_pct": 18.2,
+      "top2_pct": 21.8,
+      "top3_pct": 41.8
     },
     "4": {
-      "races": 47,
+      "races": 48,
       "1st_pct": 2.1,
-      "2nd_pct": 12.8,
-      "3rd_pct": 12.8,
-      "4th_pct": 27.7,
-      "5th_pct": 29.8,
-      "6th_pct": 14.9,
-      "top2_pct": 14.9,
-      "top3_pct": 27.7
+      "2nd_pct": 12.5,
+      "3rd_pct": 12.5,
+      "4th_pct": 29.2,
+      "5th_pct": 29.2,
+      "6th_pct": 14.6,
+      "top2_pct": 14.6,
+      "top3_pct": 27.1
     },
     "5": {
-      "races": 51,
-      "1st_pct": 2.0,
-      "2nd_pct": 15.7,
-      "3rd_pct": 21.6,
-      "4th_pct": 23.5,
-      "5th_pct": 21.6,
-      "6th_pct": 15.7,
-      "top2_pct": 17.6,
-      "top3_pct": 39.2
+      "races": 52,
+      "1st_pct": 1.9,
+      "2nd_pct": 17.3,
+      "3rd_pct": 21.2,
+      "4th_pct": 23.1,
+      "5th_pct": 21.2,
+      "6th_pct": 15.4,
+      "top2_pct": 19.2,
+      "top3_pct": 40.4
     },
     "6": {
       "races": 40,
@@ -67,15 +67,15 @@
       "top3_pct": 22.5
     }
   },
-  "hist_global_win_rate": 9.38,
+  "hist_global_win_rate": 9.22,
   "hist_avg_st": {
-    "avg_st": 0.206,
-    "st_count": 288,
+    "avg_st": 0.205,
+    "st_count": 293,
     "course_st": {
       "1": 0.192,
-      "2": 0.211,
-      "3": 0.209,
-      "4": 0.205,
+      "2": 0.207,
+      "3": 0.21,
+      "4": 0.206,
       "5": 0.203,
       "6": 0.214
     }
@@ -84,7 +84,7 @@
   "reg_no": "4417",
   "hist_exhibition": {
     "overall_avg": 6.79,
-    "count": 288,
+    "count": 293,
     "by_venue": {
       "01": {
         "avg": 6.91,
@@ -151,12 +151,12 @@
         "count": 6
       },
       "18": {
-        "avg": 6.89,
-        "count": 5
+        "avg": 6.9,
+        "count": 10
       }
     },
-    "recent_avg": 6.85,
+    "recent_avg": 6.9,
     "recent_count": 20,
-    "recent_deviation": 0.067
+    "recent_deviation": 0.081
   }
 }

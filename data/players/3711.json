@@ -1,15 +1,15 @@
 {
   "hist_global_waku_stats": {
     "1": {
-      "races": 92,
-      "1st_pct": 53.3,
-      "2nd_pct": 23.9,
-      "3rd_pct": 12.0,
-      "4th_pct": 5.4,
-      "5th_pct": 5.4,
+      "races": 94,
+      "1st_pct": 53.2,
+      "2nd_pct": 24.5,
+      "3rd_pct": 11.7,
+      "4th_pct": 5.3,
+      "5th_pct": 5.3,
       "6th_pct": 0.0,
-      "top2_pct": 77.2,
-      "top3_pct": 89.1
+      "top2_pct": 77.7,
+      "top3_pct": 89.4
     },
     "2": {
       "races": 74,
@@ -23,15 +23,15 @@
       "top3_pct": 68.9
     },
     "3": {
-      "races": 81,
-      "1st_pct": 13.6,
-      "2nd_pct": 19.8,
-      "3rd_pct": 29.6,
-      "4th_pct": 19.8,
-      "5th_pct": 9.9,
-      "6th_pct": 7.4,
-      "top2_pct": 33.3,
-      "top3_pct": 63.0
+      "races": 83,
+      "1st_pct": 13.3,
+      "2nd_pct": 19.3,
+      "3rd_pct": 28.9,
+      "4th_pct": 21.7,
+      "5th_pct": 9.6,
+      "6th_pct": 7.2,
+      "top2_pct": 32.5,
+      "top3_pct": 61.4
     },
     "4": {
       "races": 70,
@@ -45,38 +45,38 @@
       "top3_pct": 64.3
     },
     "5": {
-      "races": 69,
-      "1st_pct": 5.8,
-      "2nd_pct": 20.3,
-      "3rd_pct": 26.1,
-      "4th_pct": 15.9,
-      "5th_pct": 20.3,
-      "6th_pct": 11.6,
-      "top2_pct": 26.1,
-      "top3_pct": 52.2
+      "races": 70,
+      "1st_pct": 5.7,
+      "2nd_pct": 20.0,
+      "3rd_pct": 27.1,
+      "4th_pct": 15.7,
+      "5th_pct": 20.0,
+      "6th_pct": 11.4,
+      "top2_pct": 25.7,
+      "top3_pct": 52.9
     },
     "6": {
-      "races": 70,
-      "1st_pct": 4.3,
-      "2nd_pct": 11.4,
-      "3rd_pct": 17.1,
-      "4th_pct": 17.1,
-      "5th_pct": 21.4,
-      "6th_pct": 28.6,
-      "top2_pct": 15.7,
-      "top3_pct": 32.9
+      "races": 71,
+      "1st_pct": 4.2,
+      "2nd_pct": 11.3,
+      "3rd_pct": 18.3,
+      "4th_pct": 16.9,
+      "5th_pct": 21.1,
+      "6th_pct": 28.2,
+      "top2_pct": 15.5,
+      "top3_pct": 33.8
     }
   },
-  "hist_global_win_rate": 18.95,
+  "hist_global_win_rate": 18.92,
   "hist_avg_st": {
     "avg_st": 0.156,
-    "st_count": 458,
+    "st_count": 464,
     "course_st": {
-      "1": 0.152,
+      "1": 0.153,
       "2": 0.148,
-      "3": 0.146,
+      "3": 0.145,
       "4": 0.144,
-      "5": 0.159,
+      "5": 0.161,
       "6": 0.191
     }
   },
@@ -84,7 +84,7 @@
   "reg_no": "3711",
   "hist_exhibition": {
     "overall_avg": 6.88,
-    "count": 459,
+    "count": 465,
     "by_venue": {
       "18": {
         "avg": 7.0,
@@ -96,7 +96,7 @@
       },
       "03": {
         "avg": 6.89,
-        "count": 34
+        "count": 35
       },
       "16": {
         "avg": 6.87,
@@ -161,11 +161,15 @@
       "06": {
         "avg": 6.82,
         "count": 7
+      },
+      "20": {
+        "avg": 6.88,
+        "count": 5
       }
     },
-    "recent_avg": 6.84,
+    "recent_avg": 6.82,
     "recent_count": 20,
-    "recent_deviation": -0.099
+    "recent_deviation": -0.091
   },
   "hist_local_waku_stats": {
     "1": {

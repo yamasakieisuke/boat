@@ -1,66 +1,66 @@
 {
   "hist_global_waku_stats": {
     "3": {
-      "races": 3,
+      "races": 5,
       "1st_pct": 0.0,
       "2nd_pct": 0.0,
-      "3rd_pct": 33.3,
+      "3rd_pct": 20.0,
       "4th_pct": 0.0,
       "5th_pct": 0.0,
-      "6th_pct": 66.7,
+      "6th_pct": 80.0,
       "top2_pct": 0.0,
-      "top3_pct": 33.3
+      "top3_pct": 20.0
     },
     "4": {
-      "races": 21,
+      "races": 22,
       "1st_pct": 0.0,
       "2nd_pct": 0.0,
-      "3rd_pct": 4.8,
-      "4th_pct": 9.5,
-      "5th_pct": 33.3,
-      "6th_pct": 52.4,
+      "3rd_pct": 4.5,
+      "4th_pct": 9.1,
+      "5th_pct": 36.4,
+      "6th_pct": 50.0,
       "top2_pct": 0.0,
-      "top3_pct": 4.8
+      "top3_pct": 4.5
     },
     "5": {
-      "races": 49,
+      "races": 51,
       "1st_pct": 0.0,
       "2nd_pct": 0.0,
       "3rd_pct": 0.0,
       "4th_pct": 2.0,
-      "5th_pct": 14.3,
-      "6th_pct": 83.7,
+      "5th_pct": 13.7,
+      "6th_pct": 84.3,
       "top2_pct": 0.0,
       "top3_pct": 0.0
     },
     "6": {
-      "races": 95,
+      "races": 97,
       "1st_pct": 0.0,
       "2nd_pct": 0.0,
-      "3rd_pct": 1.1,
-      "4th_pct": 5.3,
-      "5th_pct": 11.6,
-      "6th_pct": 82.1,
+      "3rd_pct": 1.0,
+      "4th_pct": 5.2,
+      "5th_pct": 11.3,
+      "6th_pct": 82.5,
       "top2_pct": 0.0,
-      "top3_pct": 1.1
+      "top3_pct": 1.0
     }
   },
   "hist_global_win_rate": 0.0,
   "hist_avg_st": {
-    "avg_st": 0.208,
-    "st_count": 170,
+    "avg_st": 0.206,
+    "st_count": 177,
     "course_st": {
-      "3": 0.193,
-      "4": 0.198,
+      "3": 0.186,
+      "4": 0.193,
       "5": 0.195,
-      "6": 0.212
+      "6": 0.211
     }
   },
   "gender": "F",
   "reg_no": "5436",
   "hist_exhibition": {
     "overall_avg": 6.77,
-    "count": 170,
+    "count": 177,
     "by_venue": {
       "05": {
         "avg": 6.73,
@@ -80,7 +80,7 @@
       },
       "04": {
         "avg": 6.84,
-        "count": 40
+        "count": 47
       },
       "08": {
         "avg": 6.74,
@@ -99,8 +99,8 @@
         "count": 7
       }
     },
-    "recent_avg": 6.72,
+    "recent_avg": 6.74,
     "recent_count": 20,
-    "recent_deviation": -0.054
+    "recent_deviation": -0.041
   }
 }

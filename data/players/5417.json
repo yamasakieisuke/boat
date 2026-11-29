@@ -23,37 +23,37 @@
       "top3_pct": 100.0
     },
     "3": {
-      "races": 15,
-      "1st_pct": 20.0,
-      "2nd_pct": 20.0,
-      "3rd_pct": 13.3,
-      "4th_pct": 20.0,
-      "5th_pct": 20.0,
-      "6th_pct": 6.7,
-      "top2_pct": 40.0,
-      "top3_pct": 53.3
+      "races": 16,
+      "1st_pct": 18.8,
+      "2nd_pct": 18.8,
+      "3rd_pct": 12.5,
+      "4th_pct": 18.8,
+      "5th_pct": 25.0,
+      "6th_pct": 6.2,
+      "top2_pct": 37.5,
+      "top3_pct": 50.0
     },
     "4": {
-      "races": 30,
-      "1st_pct": 3.3,
-      "2nd_pct": 6.7,
-      "3rd_pct": 30.0,
-      "4th_pct": 10.0,
-      "5th_pct": 30.0,
-      "6th_pct": 20.0,
-      "top2_pct": 10.0,
-      "top3_pct": 40.0
+      "races": 31,
+      "1st_pct": 3.2,
+      "2nd_pct": 9.7,
+      "3rd_pct": 29.0,
+      "4th_pct": 9.7,
+      "5th_pct": 29.0,
+      "6th_pct": 19.4,
+      "top2_pct": 12.9,
+      "top3_pct": 41.9
     },
     "5": {
-      "races": 50,
+      "races": 51,
       "1st_pct": 0.0,
-      "2nd_pct": 6.0,
-      "3rd_pct": 8.0,
-      "4th_pct": 20.0,
-      "5th_pct": 24.0,
-      "6th_pct": 42.0,
-      "top2_pct": 6.0,
-      "top3_pct": 14.0
+      "2nd_pct": 5.9,
+      "3rd_pct": 7.8,
+      "4th_pct": 19.6,
+      "5th_pct": 23.5,
+      "6th_pct": 43.1,
+      "top2_pct": 5.9,
+      "top3_pct": 13.7
     },
     "6": {
       "races": 111,
@@ -67,15 +67,15 @@
       "top3_pct": 12.6
     }
   },
-  "hist_global_win_rate": 2.79,
+  "hist_global_win_rate": 2.75,
   "hist_avg_st": {
-    "avg_st": 0.184,
-    "st_count": 213,
+    "avg_st": 0.185,
+    "st_count": 216,
     "course_st": {
       "1": 0.17,
       "2": 0.18,
-      "3": 0.137,
-      "4": 0.195,
+      "3": 0.139,
+      "4": 0.2,
       "5": 0.175,
       "6": 0.19
     }
@@ -84,7 +84,7 @@
   "reg_no": "5417",
   "hist_exhibition": {
     "overall_avg": 6.82,
-    "count": 215,
+    "count": 218,
     "by_venue": {
       "23": {
         "avg": 6.73,
@@ -133,10 +133,14 @@
       "19": {
         "avg": 6.74,
         "count": 9
+      },
+      "02": {
+        "avg": 6.83,
+        "count": 3
       }
     },
-    "recent_avg": 6.84,
+    "recent_avg": 6.83,
     "recent_count": 20,
-    "recent_deviation": -0.019
+    "recent_deviation": -0.016
   }
 }

@@ -1,37 +1,37 @@
 {
   "hist_global_waku_stats": {
     "2": {
-      "races": 2,
+      "races": 3,
       "1st_pct": 0.0,
-      "2nd_pct": 50.0,
+      "2nd_pct": 66.7,
       "3rd_pct": 0.0,
       "4th_pct": 0.0,
       "5th_pct": 0.0,
-      "6th_pct": 50.0,
-      "top2_pct": 50.0,
-      "top3_pct": 50.0
-    },
-    "3": {
-      "races": 3,
-      "1st_pct": 33.3,
-      "2nd_pct": 0.0,
-      "3rd_pct": 33.3,
-      "4th_pct": 0.0,
-      "5th_pct": 0.0,
       "6th_pct": 33.3,
-      "top2_pct": 33.3,
+      "top2_pct": 66.7,
       "top3_pct": 66.7
     },
+    "3": {
+      "races": 4,
+      "1st_pct": 50.0,
+      "2nd_pct": 0.0,
+      "3rd_pct": 25.0,
+      "4th_pct": 0.0,
+      "5th_pct": 0.0,
+      "6th_pct": 25.0,
+      "top2_pct": 50.0,
+      "top3_pct": 75.0
+    },
     "4": {
-      "races": 29,
-      "1st_pct": 3.4,
-      "2nd_pct": 10.3,
-      "3rd_pct": 13.8,
-      "4th_pct": 20.7,
-      "5th_pct": 20.7,
-      "6th_pct": 31.0,
-      "top2_pct": 13.8,
-      "top3_pct": 27.6
+      "races": 30,
+      "1st_pct": 3.3,
+      "2nd_pct": 10.0,
+      "3rd_pct": 13.3,
+      "4th_pct": 20.0,
+      "5th_pct": 23.3,
+      "6th_pct": 30.0,
+      "top2_pct": 13.3,
+      "top3_pct": 26.7
     },
     "5": {
       "races": 50,
@@ -45,34 +45,34 @@
       "top3_pct": 20.0
     },
     "6": {
-      "races": 85,
-      "1st_pct": 2.4,
-      "2nd_pct": 7.1,
-      "3rd_pct": 16.5,
-      "4th_pct": 16.5,
-      "5th_pct": 34.1,
-      "6th_pct": 23.5,
-      "top2_pct": 9.4,
-      "top3_pct": 25.9
+      "races": 87,
+      "1st_pct": 2.3,
+      "2nd_pct": 6.9,
+      "3rd_pct": 17.2,
+      "4th_pct": 16.1,
+      "5th_pct": 33.3,
+      "6th_pct": 24.1,
+      "top2_pct": 9.2,
+      "top3_pct": 26.4
     }
   },
-  "hist_global_win_rate": 2.87,
+  "hist_global_win_rate": 3.35,
   "hist_avg_st": {
-    "avg_st": 0.157,
-    "st_count": 172,
+    "avg_st": 0.158,
+    "st_count": 177,
     "course_st": {
-      "2": 0.14,
+      "2": 0.133,
       "3": 0.117,
-      "4": 0.15,
+      "4": 0.155,
       "5": 0.14,
-      "6": 0.165
+      "6": 0.166
     }
   },
   "gender": "M",
   "reg_no": "5434",
   "hist_exhibition": {
     "overall_avg": 6.8,
-    "count": 174,
+    "count": 179,
     "by_venue": {
       "08": {
         "avg": 6.82,
@@ -125,11 +125,15 @@
       "21": {
         "avg": 6.74,
         "count": 9
+      },
+      "20": {
+        "avg": 6.87,
+        "count": 5
       }
     },
-    "recent_avg": 6.78,
+    "recent_avg": 6.8,
     "recent_count": 20,
-    "recent_deviation": -0.005
+    "recent_deviation": 0.002
   },
   "hist_local_waku_stats": {
     "4": {

@@ -1,54 +1,54 @@
 {
   "hist_global_waku_stats": {
     "4": {
-      "races": 15,
+      "races": 16,
       "1st_pct": 0.0,
-      "2nd_pct": 6.7,
-      "3rd_pct": 6.7,
-      "4th_pct": 13.3,
-      "5th_pct": 26.7,
-      "6th_pct": 46.7,
-      "top2_pct": 6.7,
-      "top3_pct": 13.3
+      "2nd_pct": 6.2,
+      "3rd_pct": 6.2,
+      "4th_pct": 12.5,
+      "5th_pct": 25.0,
+      "6th_pct": 50.0,
+      "top2_pct": 6.2,
+      "top3_pct": 12.5
     },
     "5": {
-      "races": 44,
+      "races": 45,
       "1st_pct": 0.0,
-      "2nd_pct": 4.5,
-      "3rd_pct": 13.6,
-      "4th_pct": 4.5,
-      "5th_pct": 4.5,
-      "6th_pct": 72.7,
-      "top2_pct": 4.5,
-      "top3_pct": 18.2
+      "2nd_pct": 4.4,
+      "3rd_pct": 13.3,
+      "4th_pct": 6.7,
+      "5th_pct": 4.4,
+      "6th_pct": 71.1,
+      "top2_pct": 4.4,
+      "top3_pct": 17.8
     },
     "6": {
-      "races": 88,
+      "races": 91,
       "1st_pct": 0.0,
       "2nd_pct": 1.1,
-      "3rd_pct": 4.5,
-      "4th_pct": 1.1,
-      "5th_pct": 25.0,
-      "6th_pct": 68.2,
+      "3rd_pct": 4.4,
+      "4th_pct": 2.2,
+      "5th_pct": 26.4,
+      "6th_pct": 65.9,
       "top2_pct": 1.1,
-      "top3_pct": 5.7
+      "top3_pct": 5.5
     }
   },
   "hist_global_win_rate": 0.0,
   "hist_avg_st": {
-    "avg_st": 0.184,
-    "st_count": 148,
+    "avg_st": 0.182,
+    "st_count": 153,
     "course_st": {
-      "4": 0.165,
-      "5": 0.152,
-      "6": 0.19
+      "4": 0.159,
+      "5": 0.15,
+      "6": 0.189
     }
   },
   "gender": "M",
   "reg_no": "5426",
   "hist_exhibition": {
     "overall_avg": 6.9,
-    "count": 150,
+    "count": 155,
     "by_venue": {
       "21": {
         "avg": 6.82,
@@ -71,8 +71,8 @@
         "count": 17
       },
       "18": {
-        "avg": 6.96,
-        "count": 14
+        "avg": 6.95,
+        "count": 19
       },
       "16": {
         "avg": 6.8,
@@ -83,9 +83,9 @@
         "count": 14
       }
     },
-    "recent_avg": 6.85,
+    "recent_avg": 6.88,
     "recent_count": 20,
-    "recent_deviation": -0.009
+    "recent_deviation": -0.001
   },
   "hist_local_waku_stats": {
     "4": {

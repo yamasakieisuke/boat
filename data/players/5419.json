@@ -1,46 +1,46 @@
 {
   "hist_global_waku_stats": {
     "4": {
-      "races": 38,
+      "races": 40,
       "1st_pct": 0.0,
-      "2nd_pct": 2.6,
-      "3rd_pct": 5.3,
-      "4th_pct": 7.9,
-      "5th_pct": 34.2,
+      "2nd_pct": 2.5,
+      "3rd_pct": 5.0,
+      "4th_pct": 10.0,
+      "5th_pct": 32.5,
       "6th_pct": 50.0,
-      "top2_pct": 2.6,
-      "top3_pct": 7.9
+      "top2_pct": 2.5,
+      "top3_pct": 7.5
     },
     "5": {
-      "races": 65,
+      "races": 66,
       "1st_pct": 0.0,
-      "2nd_pct": 3.1,
-      "3rd_pct": 6.2,
-      "4th_pct": 18.5,
-      "5th_pct": 21.5,
-      "6th_pct": 50.8,
-      "top2_pct": 3.1,
-      "top3_pct": 9.2
+      "2nd_pct": 3.0,
+      "3rd_pct": 6.1,
+      "4th_pct": 18.2,
+      "5th_pct": 22.7,
+      "6th_pct": 50.0,
+      "top2_pct": 3.0,
+      "top3_pct": 9.1
     },
     "6": {
-      "races": 124,
+      "races": 126,
       "1st_pct": 0.0,
       "2nd_pct": 0.0,
-      "3rd_pct": 7.3,
-      "4th_pct": 15.3,
-      "5th_pct": 21.0,
-      "6th_pct": 56.5,
+      "3rd_pct": 7.9,
+      "4th_pct": 15.1,
+      "5th_pct": 20.6,
+      "6th_pct": 56.3,
       "top2_pct": 0.0,
-      "top3_pct": 7.3
+      "top3_pct": 7.9
     }
   },
   "hist_global_win_rate": 0.0,
   "hist_avg_st": {
-    "avg_st": 0.224,
-    "st_count": 233,
+    "avg_st": 0.222,
+    "st_count": 238,
     "course_st": {
-      "4": 0.198,
-      "5": 0.193,
+      "4": 0.191,
+      "5": 0.19,
       "6": 0.231
     }
   },
@@ -48,7 +48,7 @@
   "reg_no": "5419",
   "hist_exhibition": {
     "overall_avg": 6.8,
-    "count": 234,
+    "count": 239,
     "by_venue": {
       "02": {
         "avg": 6.75,
@@ -79,8 +79,8 @@
         "count": 24
       },
       "03": {
-        "avg": 6.85,
-        "count": 18
+        "avg": 6.84,
+        "count": 23
       },
       "10": {
         "avg": 6.85,
@@ -111,8 +111,8 @@
         "count": 8
       }
     },
-    "recent_avg": 6.85,
+    "recent_avg": 6.8,
     "recent_count": 20,
-    "recent_deviation": -0.014
+    "recent_deviation": -0.032
   }
 }
