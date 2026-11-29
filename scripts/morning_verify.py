@@ -322,7 +322,30 @@ def main():
     venues = [f"{JCD_TO_VENUE.get(j, j)}({j})" for j in jcds]
     print(f"  対象会場: {', '.join(venues)}")
 
-    # ① 結果取得（LZH 優先 → HTML フォールバック）
+    # ① 結果取得
+    #
+    # ⚠️ 2026-11-19 頃から **mbrace.or.jp の LZH も boatrace.jp の HTML も 403**
+    #    （Akamai のボット保護）。両方とも使えないので Open API を先頭に置く。
+    #    結果CSVが2026-11-17で凍結し、verify・build_stats・各種検証が
+    #    11日間すべて空回りしていた。
+    #    LZH/HTML は復活したときのために残してあるが、API で取れたらスキップする。
+    if not args.verify_only:
+        csv_path = BASE_DIR / "data" / "results_csv" / f"{date_str}.csv"
+        print(f"\n【結果取得 STEP 0】Open API から取得")
+        rc = subprocess.run(
+            [sys.executable, str(BASE_DIR / "scripts" / "import_results_openapi.py"),
+             "--date", date_str, "--overwrite"],
+            cwd=str(BASE_DIR)).returncode
+        if rc == 0 and csv_path.exists() and csv_path.stat().st_size > 0:
+            print(f"  Open API から結果CSVを作成: {csv_path.name}")
+            run_integrity_check(date_str)
+            saved_jcds = jcds
+            if not args.fetch_only:
+                print(f"\n【verify 実行】{date_str}")
+                run_verify(date_str, saved_jcds)
+            return
+        print(f"  [WARN] Open API で取れなかったので LZH/HTML を試す")
+
     if not args.verify_only:
         print(f"\n【結果取得 STEP 1/2】LZH 一括取得を試行 (mbrace.or.jp)")
         lzh_rows = fetch_via_lzh(date_str, jcds)
