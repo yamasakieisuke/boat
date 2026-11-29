@@ -4606,8 +4606,17 @@ if __name__ == "__main__":
     # ── 第1パス: 全レースを quiet で予測してデータ収集 ────────────
     # 発走時刻を一括取得（キャッシュあれば即時）
     try:
-        from scraper import scrape_start_times as _get_stimes
-        start_times = _get_stimes(args.jcd, args.date)
+        # 発走時刻は出走表（Open API 由来）の start_time を使う。
+        # boatrace.jp の racelist スクレイプは Akamai のボット保護で 403（2026-11-19頃）。
+        start_times = {}
+        for _r in range(1, 13):
+            _rc = load_racecard(args.jcd, args.date, _r) or {}
+            _st = _rc.get("start_time")
+            if _st:
+                start_times[_r] = _st
+        if not start_times:
+            from scraper import scrape_start_times as _get_stimes
+            start_times = _get_stimes(args.jcd, args.date)
     except Exception:
         start_times = {}
 

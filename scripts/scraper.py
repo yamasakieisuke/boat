@@ -90,6 +90,14 @@ def fetch(url, params=None, wait=1.5, retries=2, timeout=15):
             return res.text
         except (requests.Timeout, requests.ConnectionError, requests.HTTPError) as e:
             last_err = e
+            # ⚠️ docstring は「4xx は即時諦める」と書いてあるのに、実際は 403 でも
+            #    10秒+20秒 待って3回叩いていた。boatrace.jp が Akamai のボット保護で
+            #    全URL 403 になった（2026-11-19頃）ため、1呼び出しごとに30秒を
+            #    無駄にしていた。4xx は相手が明示的に断っているので再試行しない。
+            status = getattr(getattr(e, "response", None), "status_code", None)
+            if isinstance(status, int) and 400 <= status < 500:
+                print(f"[WARN] fetch {status}（再試行しない）: {url}")
+                break
             if attempt < retries:
                 backoff = 10 * (attempt + 1)
                 print(f"[WARN] fetch retry {attempt+1}/{retries} in {backoff}s: {url} -> {e}")

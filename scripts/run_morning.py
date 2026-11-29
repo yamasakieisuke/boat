@@ -38,12 +38,71 @@ WATCH_CLASSES = {"lady", "ladies", "venus"}  # オールレディース系（boa
 INDEX_URL = "https://www.boatrace.jp/owpc/pc/race/index"
 
 
-def fetch_active_venues(date_str: str) -> list[dict]:
-    """boatrace.jp トップから開催会場+グレードを返す。
+# Open API の race_grade_number → 既存のグレード表記。
+# 実データで突き合わせて確認した（チャレンジカップ=1 / 開設周年記念・高松宮記念=2 /
+# サッポロビールカップ等=4 / 一般戦=5）。3 は G2 のはず（標本に出なかった）。
+OPENAPI_GRADE = {1: "SG", 2: "G1", 3: "G2", 4: "G3", 5: "ippan"}
+OPENAPI_PROGRAMS = "https://boatraceopenapi.github.io/programs/v2/{y}/{d}.json"
+
+
+def fetch_active_venues_openapi(date_str: str) -> list[dict]:
+    """Boatrace Open API から開催会場+グレードを返す。
+
+    **boatrace.jp は 2026-11-19 頃から Akamai のボット保護で全URLが 403**
+    （robots.txt すら 403）。運営が意図的に置いたアクセス制御なので回避しない。
+    Open API（有志の公開プロジェクト）は同じ情報を配信しているのでそちらを使う。
 
     返り値: [{"jcd": "22", "grade": "G2" | "ippan" | None}, ...]
     """
+    import requests
+
+    url = OPENAPI_PROGRAMS.format(y=date_str[:4], d=date_str)
+    try:
+        res = requests.get(url, headers={"User-Agent": "boat-import/1.0 (personal research)"},
+                           timeout=30)
+        res.raise_for_status()
+        rows = res.json().get("programs") or []
+    except Exception as e:
+        print(f"[ERROR] Open API から開催会場を取得できない: {e}", file=sys.stderr)
+        return []
+
+    # 会場ごとに1行あればよい。グレードはレース間で同じ。
+    by_jcd: dict[str, dict] = {}
+    for r in rows:
+        try:
+            jcd = f"{int(r['race_stadium_number']):02d}"
+        except (KeyError, TypeError, ValueError):
+            continue
+        if jcd in by_jcd:
+            continue
+        grade = OPENAPI_GRADE.get(r.get("race_grade_number"))
+        # レディース系は boatrace.jp の is-* クラスで見ていたが API には無いので
+        # 大会名から拾う。predictor 側は is_all_female_race() で出走表から判定するので
+        # ここは polling 対象の選定に使うだけ。
+        title = f"{r.get('race_title','')} {r.get('race_subtitle','')}"
+        if any(k in title for k in ("レディース", "ヴィーナス", "レディス", "WOMEN")):
+            grade = grade if grade in GRADE_ORDER else "lady"
+        by_jcd[jcd] = {"jcd": jcd, "grade": grade}
+    return [by_jcd[k] for k in sorted(by_jcd)]
+
+
+def fetch_active_venues(date_str: str) -> list[dict]:
+    """開催会場+グレードを返す。Open API を正とし、旧スクレイプは使わない。"""
+    return fetch_active_venues_openapi(date_str)
+
+
+def fetch_active_venues_scrape(date_str: str) -> list[dict]:
+    """旧: boatrace.jp トップからのスクレイプ。**2026-11-19 以降 403 で使えない。**
+
+    Akamai のボット保護が入り、トップページも robots.txt も 403 を返す。
+    参照用に残してあるが呼び出していない。復活させる場合は運営の方針を確認すること。
+    """
     html = sc.fetch(INDEX_URL, params={"hd": date_str}, wait=0.5)
+    if not html:
+        # ⚠️ ここで None を素通りさせて finditer(None) に渡し、
+        #    TypeError で朝バッチ全体が落ちていた（11日間 predict が停止）。
+        print(f"[ERROR] 開催会場ページを取得できなかった: {date_str}", file=sys.stderr)
+        return []
     place_re = re.compile(r"text_place1_(\d{2})\.png")
     class_re = re.compile(
         r'class="(is-(?:SG|PG1|G1|G2|G3|ippan|lady|rookie[\w_]*|venus|sport|memorial)[\w]*?)\s'
@@ -135,22 +194,36 @@ def process_venue(jcd: str, date_str: str) -> bool:
     """1会場の STEP 3-5。失敗時 False。"""
     try:
         races = list(range(1, 13))
-        sc._run_parallel_race_jobs(
-            [(r, lambda r=r: sc.scrape_racecard(jcd, date_str, r)) for r in races],
-            label=f"出走表 {jcd} {date_str}",
-        )
-        sc._run_parallel_race_jobs(
-            [(r, lambda r=r: sc.scrape_players_from_racecard(jcd, date_str, r)) for r in races],
-            label=f"選手 {jcd} {date_str}",
-        )
-        sc._run_parallel_race_jobs(
-            [(r, lambda r=r: sc.scrape_weather(jcd, date_str, r)) for r in races],
-            label=f"気象 {jcd} {date_str}",
-        )
-        sc._run_parallel_race_jobs(
-            [(r, lambda r=r: sc.scrape_comments(jcd, date_str, r)) for r in races],
-            label=f"コメント {jcd} {date_str}",
-        )
+
+        # ── 出走表・気象: Open API から取る（2026-11-29 切り替え）────────────
+        # **boatrace.jp は 2026-11-19 頃から Akamai のボット保護で全URLが 403**。
+        # トップページも robots.txt も 403。運営が意図的に置いたアクセス制御なので
+        # 回避しない。Open API（有志の公開プロジェクト）に出所を移す。
+        #
+        # 取れるもの: 出走表（api/v1）/ 気象・展示タイム・展示ST・展示進入（previews/v2）
+        # 取れなくなったもの: 選手プロフィールの追加スクレイプ（hist_avg_st は
+        #   build_stats.py が結果CSVから作るので予想は動く）
+        #
+        # ⚠️ 1日1回で全会場ぶん入るので、会場ごとに呼ぶと同じURLを何度も叩く。
+        #    ファイルが既にあればスキップされる実装に頼っている。
+        rc = run(["python3", "scripts/import_racecards_openapi.py",
+                  "--from", date_str, "--to", date_str])
+        if rc != 0:
+            print(f"[WARN] 出走表の取り込み失敗 date={date_str} rc={rc}", file=sys.stderr)
+        rc = run(["python3", "scripts/import_previews_openapi.py",
+                  "--from", date_str, "--to", date_str, "--overwrite"])
+        if rc != 0:
+            print(f"[WARN] 展示/気象の取り込み失敗 date={date_str} rc={rc}", file=sys.stderr)
+
+        # コメントは会場公式サイト（boatrace.jp ではない）なのでまだ生きている可能性がある。
+        # 落ちても予想は中立値で続行する。
+        try:
+            sc._run_parallel_race_jobs(
+                [(r, lambda r=r: sc.scrape_comments(jcd, date_str, r)) for r in races],
+                label=f"コメント {jcd} {date_str}",
+            )
+        except Exception as ce:
+            print(f"[WARN] コメント取得で例外（続行）: {ce}", file=sys.stderr)
         rc = run(["python3", "scripts/fetch_tide.py", "--jcd", jcd, "--date", date_str])
         if rc != 0:
             print(f"[WARN] fetch_tide failed jcd={jcd} rc={rc}", file=sys.stderr)

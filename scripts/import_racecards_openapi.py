@@ -77,6 +77,9 @@ def to_racecard(date: str, jcd: str, rno: int, race: dict) -> dict:
         "date": date,
         "race_no": rno,
         "race_name": (race.get("subtitle") or "").strip(),
+        # 締切時刻＝発走時刻。boatrace.jp の racelist スクレイプが 403 になったので
+        # ここから取る（predictor が出力の発走時刻表示に使う）。
+        "start_time": (race.get("closed_at") or "")[11:16],
         "tournament_grade": race.get("grade_number_source") or "",
         "racers": racers,
         "_source": "boatraceopenapi/api v1",
