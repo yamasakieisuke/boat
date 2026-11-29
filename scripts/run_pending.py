@@ -188,15 +188,21 @@ def run_exhibition_task(task: dict) -> str:
     # 取得を試みる
     try:
         sys.path.insert(0, str(Path(__file__).parent))
-        from scraper import scrape_exhibition, scrape_pitreport
-        result = scrape_exhibition(jcd, date, race_no)
-        if result and result.get("exhibition"):
-            # R7〜12はピットレポートも同時取得（公式仕様: R7以降のみ掲載）
-            if race_no >= 7:
-                try:
-                    scrape_pitreport(jcd, date, race_no)
-                except Exception as pe:
-                    print(f"  [WARN] pitreport取得失敗（続行）: {pe}")
+        # 展示は Open API（previews/v2）から取る。
+        # **boatrace.jp の展示ページは 2026-11-19 頃から Akamai のボット保護で 403。**
+        # API は1ファイルに全会場・全レースが入るので、1回の取り込みで
+        # この日のぶんが全部書かれる。日中に順次埋まっていくので毎回上書きする。
+        #
+        # ⚠️ ピットレポート（R7-12・全会場）は boatrace.jp 由来なので取れなくなった。
+        #    代替は無い。comment_score は中立値にフォールバックする。
+        import subprocess
+        base = Path(__file__).resolve().parent.parent
+        subprocess.run([sys.executable, str(base / "scripts" / "import_previews_openapi.py"),
+                        "--from", date, "--to", date, "--overwrite"],
+                       cwd=str(base), capture_output=True)
+        ex_path = base / "data" / "raw" / date / f"{jcd}_R{race_no:02d}_exhibition.json"
+        result = {"exhibition": True} if ex_path.exists() else None
+        if result:
             # 福岡(jcd=22)はオリジナル展示（一周/まわり足/直線）も同時取得（v5.21）
             if jcd == "22":
                 try:
