@@ -1,13 +1,13 @@
 {
   "hist_global_waku_stats": {
     "4": {
-      "races": 6,
+      "races": 7,
       "1st_pct": 0.0,
       "2nd_pct": 0.0,
       "3rd_pct": 0.0,
-      "4th_pct": 16.7,
-      "5th_pct": 16.7,
-      "6th_pct": 66.7,
+      "4th_pct": 14.3,
+      "5th_pct": 14.3,
+      "6th_pct": 71.4,
       "top2_pct": 0.0,
       "top3_pct": 0.0
     },
@@ -23,31 +23,31 @@
       "top3_pct": 0.0
     },
     "6": {
-      "races": 95,
+      "races": 96,
       "1st_pct": 0.0,
-      "2nd_pct": 1.1,
-      "3rd_pct": 1.1,
-      "4th_pct": 1.1,
-      "5th_pct": 12.6,
-      "6th_pct": 84.2,
-      "top2_pct": 1.1,
+      "2nd_pct": 1.0,
+      "3rd_pct": 1.0,
+      "4th_pct": 1.0,
+      "5th_pct": 12.5,
+      "6th_pct": 84.4,
+      "top2_pct": 1.0,
       "top3_pct": 2.1
     }
   },
   "hist_global_win_rate": 0.0,
   "hist_avg_st": {
-    "avg_st": 0.198,
-    "st_count": 139,
+    "avg_st": 0.197,
+    "st_count": 141,
     "course_st": {
       "5": 0.158,
-      "6": 0.199
+      "6": 0.198
     }
   },
   "gender": "F",
   "reg_no": "5444",
   "hist_exhibition": {
     "overall_avg": 6.8,
-    "count": 141,
+    "count": 143,
     "by_venue": {
       "07": {
         "avg": 6.75,
@@ -94,12 +94,12 @@
         "count": 7
       },
       "01": {
-        "avg": 6.85,
-        "count": 3
+        "avg": 6.82,
+        "count": 5
       }
     },
     "recent_avg": 6.78,
     "recent_count": 20,
-    "recent_deviation": -0.006
+    "recent_deviation": -0.014
   }
 }
