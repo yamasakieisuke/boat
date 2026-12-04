@@ -1,0 +1,975 @@
+{
+ "meta": {
+  "races": 92292,
+  "combos": 120,
+  "takeout": 0.25,
+  "k_shrink": 200.0,
+  "roi_fit": {
+   "a": 0.9318,
+   "b": 0.1388
+  },
+  "note": "実オッズの代替。EV = (P_model/base_rate) * roi"
+ },
+ "combos": {
+  "1-2-3": {
+   "base_rate": 0.07058,
+   "roi": 0.7839,
+   "roi_raw": 0.7843,
+   "pay_median": 820,
+   "odds_fair": 10.6,
+   "n": 6514
+  },
+  "1-2-4": {
+   "base_rate": 0.050893,
+   "roi": 0.715,
+   "roi_raw": 0.7134,
+   "pay_median": 1010,
+   "odds_fair": 14.7,
+   "n": 4697
+  },
+  "1-2-5": {
+   "base_rate": 0.036341,
+   "roi": 0.7241,
+   "roi_raw": 0.7236,
+   "pay_median": 1360,
+   "odds_fair": 20.6,
+   "n": 3354
+  },
+  "1-2-6": {
+   "base_rate": 0.02685,
+   "roi": 0.7633,
+   "roi_raw": 0.7673,
+   "pay_median": 1830,
+   "odds_fair": 27.9,
+   "n": 2478
+  },
+  "1-3-2": {
+   "base_rate": 0.054555,
+   "roi": 0.7742,
+   "roi_raw": 0.7749,
+   "pay_median": 1060,
+   "odds_fair": 13.7,
+   "n": 5035
+  },
+  "1-3-4": {
+   "base_rate": 0.044652,
+   "roi": 0.7065,
+   "roi_raw": 0.7047,
+   "pay_median": 1110,
+   "odds_fair": 16.8,
+   "n": 4121
+  },
+  "1-3-5": {
+   "base_rate": 0.033611,
+   "roi": 0.6911,
+   "roi_raw": 0.6887,
+   "pay_median": 1360,
+   "odds_fair": 22.3,
+   "n": 3102
+  },
+  "1-3-6": {
+   "base_rate": 0.023469,
+   "roi": 0.6553,
+   "roi_raw": 0.6506,
+   "pay_median": 1870,
+   "odds_fair": 32.0,
+   "n": 2166
+  },
+  "1-4-2": {
+   "base_rate": 0.034759,
+   "roi": 0.7448,
+   "roi_raw": 0.7458,
+   "pay_median": 1470,
+   "odds_fair": 21.6,
+   "n": 3208
+  },
+  "1-4-3": {
+   "base_rate": 0.028908,
+   "roi": 0.7014,
+   "roi_raw": 0.7002,
+   "pay_median": 1685,
+   "odds_fair": 25.9,
+   "n": 2668
+  },
+  "1-4-5": {
+   "base_rate": 0.021584,
+   "roi": 0.649,
+   "roi_raw": 0.6439,
+   "pay_median": 2075,
+   "odds_fair": 34.7,
+   "n": 1992
+  },
+  "1-4-6": {
+   "base_rate": 0.01725,
+   "roi": 0.6664,
+   "roi_raw": 0.6638,
+   "pay_median": 2455,
+   "odds_fair": 43.5,
+   "n": 1592
+  },
+  "1-5-2": {
+   "base_rate": 0.02063,
+   "roi": 0.7733,
+   "roi_raw": 0.7812,
+   "pay_median": 2390,
+   "odds_fair": 36.4,
+   "n": 1904
+  },
+  "1-5-3": {
+   "base_rate": 0.01946,
+   "roi": 0.7321,
+   "roi_raw": 0.7363,
+   "pay_median": 2440,
+   "odds_fair": 38.5,
+   "n": 1796
+  },
+  "1-5-4": {
+   "base_rate": 0.014292,
+   "roi": 0.707,
+   "roi_raw": 0.7117,
+   "pay_median": 3420,
+   "odds_fair": 52.5,
+   "n": 1319
+  },
+  "1-5-6": {
+   "base_rate": 0.010369,
+   "roi": 0.637,
+   "roi_raw": 0.6329,
+   "pay_median": 3750,
+   "odds_fair": 72.3,
+   "n": 957
+  },
+  "1-6-2": {
+   "base_rate": 0.012049,
+   "roi": 0.698,
+   "roi_raw": 0.7038,
+   "pay_median": 3380,
+   "odds_fair": 62.2,
+   "n": 1112
+  },
+  "1-6-3": {
+   "base_rate": 0.01038,
+   "roi": 0.6442,
+   "roi_raw": 0.6416,
+   "pay_median": 3510,
+   "odds_fair": 72.3,
+   "n": 958
+  },
+  "1-6-4": {
+   "base_rate": 0.008993,
+   "roi": 0.6801,
+   "roi_raw": 0.6878,
+   "pay_median": 4240,
+   "odds_fair": 83.4,
+   "n": 830
+  },
+  "1-6-5": {
+   "base_rate": 0.006328,
+   "roi": 0.5766,
+   "roi_raw": 0.5594,
+   "pay_median": 5760,
+   "odds_fair": 118.5,
+   "n": 584
+  },
+  "2-1-3": {
+   "base_rate": 0.020782,
+   "roi": 0.7089,
+   "roi_raw": 0.71,
+   "pay_median": 2340,
+   "odds_fair": 36.1,
+   "n": 1918
+  },
+  "2-1-4": {
+   "base_rate": 0.016459,
+   "roi": 0.643,
+   "roi_raw": 0.6376,
+   "pay_median": 2750,
+   "odds_fair": 45.6,
+   "n": 1519
+  },
+  "2-1-5": {
+   "base_rate": 0.012374,
+   "roi": 0.6556,
+   "roi_raw": 0.6537,
+   "pay_median": 3405,
+   "odds_fair": 60.6,
+   "n": 1142
+  },
+  "2-1-6": {
+   "base_rate": 0.008874,
+   "roi": 0.5967,
+   "roi_raw": 0.5844,
+   "pay_median": 3850,
+   "odds_fair": 84.5,
+   "n": 819
+  },
+  "2-3-1": {
+   "base_rate": 0.009622,
+   "roi": 0.6579,
+   "roi_raw": 0.6592,
+   "pay_median": 4320,
+   "odds_fair": 77.9,
+   "n": 888
+  },
+  "2-3-4": {
+   "base_rate": 0.008408,
+   "roi": 0.6538,
+   "roi_raw": 0.6564,
+   "pay_median": 4015,
+   "odds_fair": 89.2,
+   "n": 776
+  },
+  "2-3-5": {
+   "base_rate": 0.006718,
+   "roi": 0.5332,
+   "roi_raw": 0.5019,
+   "pay_median": 3825,
+   "odds_fair": 111.6,
+   "n": 620
+  },
+  "2-3-6": {
+   "base_rate": 0.005569,
+   "roi": 0.6331,
+   "roi_raw": 0.6386,
+   "pay_median": 5110,
+   "odds_fair": 134.7,
+   "n": 514
+  },
+  "2-4-1": {
+   "base_rate": 0.007574,
+   "roi": 0.646,
+   "roi_raw": 0.6485,
+   "pay_median": 5270,
+   "odds_fair": 99.0,
+   "n": 699
+  },
+  "2-4-3": {
+   "base_rate": 0.006209,
+   "roi": 0.6364,
+   "roi_raw": 0.6402,
+   "pay_median": 5360,
+   "odds_fair": 120.8,
+   "n": 573
+  },
+  "2-4-5": {
+   "base_rate": 0.004887,
+   "roi": 0.5729,
+   "roi_raw": 0.556,
+   "pay_median": 5320,
+   "odds_fair": 153.5,
+   "n": 451
+  },
+  "2-4-6": {
+   "base_rate": 0.004096,
+   "roi": 0.5579,
+   "roi_raw": 0.5355,
+   "pay_median": 7210,
+   "odds_fair": 183.1,
+   "n": 378
+  },
+  "2-5-1": {
+   "base_rate": 0.004897,
+   "roi": 0.6203,
+   "roi_raw": 0.6244,
+   "pay_median": 7345,
+   "odds_fair": 153.1,
+   "n": 452
+  },
+  "2-5-3": {
+   "base_rate": 0.004247,
+   "roi": 0.5713,
+   "roi_raw": 0.5554,
+   "pay_median": 5870,
+   "odds_fair": 176.6,
+   "n": 392
+  },
+  "2-5-4": {
+   "base_rate": 0.003251,
+   "roi": 0.5454,
+   "roi_raw": 0.5181,
+   "pay_median": 7690,
+   "odds_fair": 230.7,
+   "n": 300
+  },
+  "2-5-6": {
+   "base_rate": 0.002568,
+   "roi": 0.5501,
+   "roi_raw": 0.5314,
+   "pay_median": 9590,
+   "odds_fair": 292.1,
+   "n": 237
+  },
+  "2-6-1": {
+   "base_rate": 0.003218,
+   "roi": 0.5703,
+   "roi_raw": 0.5599,
+   "pay_median": 8810,
+   "odds_fair": 233.1,
+   "n": 297
+  },
+  "2-6-3": {
+   "base_rate": 0.002871,
+   "roi": 0.5768,
+   "roi_raw": 0.5752,
+   "pay_median": 8150,
+   "odds_fair": 261.2,
+   "n": 265
+  },
+  "2-6-4": {
+   "base_rate": 0.002221,
+   "roi": 0.5604,
+   "roi_raw": 0.5574,
+   "pay_median": 9230,
+   "odds_fair": 337.7,
+   "n": 205
+  },
+  "2-6-5": {
+   "base_rate": 0.001896,
+   "roi": 0.5441,
+   "roi_raw": 0.5329,
+   "pay_median": 14020,
+   "odds_fair": 395.5,
+   "n": 175
+  },
+  "3-1-2": {
+   "base_rate": 0.013316,
+   "roi": 0.6939,
+   "roi_raw": 0.6976,
+   "pay_median": 3940,
+   "odds_fair": 56.3,
+   "n": 1229
+  },
+  "3-1-4": {
+   "base_rate": 0.0157,
+   "roi": 0.7434,
+   "roi_raw": 0.752,
+   "pay_median": 3210,
+   "odds_fair": 47.8,
+   "n": 1449
+  },
+  "3-1-5": {
+   "base_rate": 0.013273,
+   "roi": 0.7174,
+   "roi_raw": 0.7249,
+   "pay_median": 3270,
+   "odds_fair": 56.5,
+   "n": 1225
+  },
+  "3-1-6": {
+   "base_rate": 0.009123,
+   "roi": 0.6308,
+   "roi_raw": 0.6265,
+   "pay_median": 4125,
+   "odds_fair": 82.2,
+   "n": 842
+  },
+  "3-2-1": {
+   "base_rate": 0.007368,
+   "roi": 0.6478,
+   "roi_raw": 0.6514,
+   "pay_median": 6080,
+   "odds_fair": 101.8,
+   "n": 680
+  },
+  "3-2-4": {
+   "base_rate": 0.007184,
+   "roi": 0.6861,
+   "roi_raw": 0.7017,
+   "pay_median": 6160,
+   "odds_fair": 104.4,
+   "n": 663
+  },
+  "3-2-5": {
+   "base_rate": 0.006501,
+   "roi": 0.6946,
+   "roi_raw": 0.7168,
+   "pay_median": 5690,
+   "odds_fair": 115.4,
+   "n": 600
+  },
+  "3-2-6": {
+   "base_rate": 0.004572,
+   "roi": 0.6072,
+   "roi_raw": 0.6073,
+   "pay_median": 7435,
+   "odds_fair": 164.0,
+   "n": 422
+  },
+  "3-4-1": {
+   "base_rate": 0.007195,
+   "roi": 0.6266,
+   "roi_raw": 0.6243,
+   "pay_median": 5580,
+   "odds_fair": 104.2,
+   "n": 664
+  },
+  "3-4-2": {
+   "base_rate": 0.005862,
+   "roi": 0.7079,
+   "roi_raw": 0.7397,
+   "pay_median": 6830,
+   "odds_fair": 127.9,
+   "n": 541
+  },
+  "3-4-5": {
+   "base_rate": 0.005905,
+   "roi": 0.5724,
+   "roi_raw": 0.5541,
+   "pay_median": 5350,
+   "odds_fair": 127.0,
+   "n": 545
+  },
+  "3-4-6": {
+   "base_rate": 0.004551,
+   "roi": 0.5481,
+   "roi_raw": 0.5202,
+   "pay_median": 6040,
+   "odds_fair": 164.8,
+   "n": 420
+  },
+  "3-5-1": {
+   "base_rate": 0.005298,
+   "roi": 0.6307,
+   "roi_raw": 0.6367,
+   "pay_median": 6570,
+   "odds_fair": 141.6,
+   "n": 489
+  },
+  "3-5-2": {
+   "base_rate": 0.004616,
+   "roi": 0.6522,
+   "roi_raw": 0.6731,
+   "pay_median": 7325,
+   "odds_fair": 162.5,
+   "n": 426
+  },
+  "3-5-4": {
+   "base_rate": 0.003803,
+   "roi": 0.5635,
+   "roi_raw": 0.5451,
+   "pay_median": 8440,
+   "odds_fair": 197.2,
+   "n": 351
+  },
+  "3-5-6": {
+   "base_rate": 0.003446,
+   "roi": 0.5697,
+   "roi_raw": 0.5571,
+   "pay_median": 8210,
+   "odds_fair": 217.7,
+   "n": 318
+  },
+  "3-6-1": {
+   "base_rate": 0.003175,
+   "roi": 0.553,
+   "roi_raw": 0.5311,
+   "pay_median": 8050,
+   "odds_fair": 236.2,
+   "n": 293
+  },
+  "3-6-2": {
+   "base_rate": 0.00221,
+   "roi": 0.5231,
+   "roi_raw": 0.4838,
+   "pay_median": 8230,
+   "odds_fair": 339.3,
+   "n": 204
+  },
+  "3-6-4": {
+   "base_rate": 0.002828,
+   "roi": 0.6279,
+   "roi_raw": 0.6662,
+   "pay_median": 10110,
+   "odds_fair": 265.2,
+   "n": 261
+  },
+  "3-6-5": {
+   "base_rate": 0.001961,
+   "roi": 0.4872,
+   "roi_raw": 0.4112,
+   "pay_median": 10790,
+   "odds_fair": 382.4,
+   "n": 181
+  },
+  "4-1-2": {
+   "base_rate": 0.008343,
+   "roi": 0.6247,
+   "roi_raw": 0.6198,
+   "pay_median": 4590,
+   "odds_fair": 89.9,
+   "n": 770
+  },
+  "4-1-3": {
+   "base_rate": 0.006469,
+   "roi": 0.5993,
+   "roi_raw": 0.5898,
+   "pay_median": 5990,
+   "odds_fair": 115.9,
+   "n": 597
+  },
+  "4-1-5": {
+   "base_rate": 0.009318,
+   "roi": 0.7058,
+   "roi_raw": 0.7188,
+   "pay_median": 4525,
+   "odds_fair": 80.5,
+   "n": 860
+  },
+  "4-1-6": {
+   "base_rate": 0.006664,
+   "roi": 0.6261,
+   "roi_raw": 0.6249,
+   "pay_median": 5250,
+   "odds_fair": 112.6,
+   "n": 615
+  },
+  "4-2-1": {
+   "base_rate": 0.006382,
+   "roi": 0.6634,
+   "roi_raw": 0.6757,
+   "pay_median": 6680,
+   "odds_fair": 117.5,
+   "n": 589
+  },
+  "4-2-3": {
+   "base_rate": 0.004182,
+   "roi": 0.6309,
+   "roi_raw": 0.6461,
+   "pay_median": 9050,
+   "odds_fair": 179.3,
+   "n": 386
+  },
+  "4-2-5": {
+   "base_rate": 0.004767,
+   "roi": 0.5855,
+   "roi_raw": 0.5746,
+   "pay_median": 6820,
+   "odds_fair": 157.3,
+   "n": 440
+  },
+  "4-2-6": {
+   "base_rate": 0.003911,
+   "roi": 0.6431,
+   "roi_raw": 0.6683,
+   "pay_median": 9420,
+   "odds_fair": 191.7,
+   "n": 361
+  },
+  "4-3-1": {
+   "base_rate": 0.004648,
+   "roi": 0.631,
+   "roi_raw": 0.6418,
+   "pay_median": 9190,
+   "odds_fair": 161.3,
+   "n": 429
+  },
+  "4-3-2": {
+   "base_rate": 0.003099,
+   "roi": 0.5471,
+   "roi_raw": 0.5216,
+   "pay_median": 10410,
+   "odds_fair": 242.0,
+   "n": 286
+  },
+  "4-3-5": {
+   "base_rate": 0.004302,
+   "roi": 0.6373,
+   "roi_raw": 0.6544,
+   "pay_median": 8630,
+   "odds_fair": 174.4,
+   "n": 397
+  },
+  "4-3-6": {
+   "base_rate": 0.003608,
+   "roi": 0.7185,
+   "roi_raw": 0.794,
+   "pay_median": 11550,
+   "odds_fair": 207.9,
+   "n": 333
+  },
+  "4-5-1": {
+   "base_rate": 0.006783,
+   "roi": 0.6323,
+   "roi_raw": 0.6328,
+   "pay_median": 4740,
+   "odds_fair": 110.6,
+   "n": 626
+  },
+  "4-5-2": {
+   "base_rate": 0.004865,
+   "roi": 0.5577,
+   "roi_raw": 0.5341,
+   "pay_median": 6360,
+   "odds_fair": 154.2,
+   "n": 449
+  },
+  "4-5-3": {
+   "base_rate": 0.004042,
+   "roi": 0.6133,
+   "roi_raw": 0.6206,
+   "pay_median": 9180,
+   "odds_fair": 185.6,
+   "n": 373
+  },
+  "4-5-6": {
+   "base_rate": 0.005548,
+   "roi": 0.6003,
+   "roi_raw": 0.5932,
+   "pay_median": 5675,
+   "odds_fair": 135.2,
+   "n": 512
+  },
+  "4-6-1": {
+   "base_rate": 0.00415,
+   "roi": 0.5579,
+   "roi_raw": 0.5354,
+   "pay_median": 6680,
+   "odds_fair": 180.7,
+   "n": 383
+  },
+  "4-6-2": {
+   "base_rate": 0.003153,
+   "roi": 0.5907,
+   "roi_raw": 0.5948,
+   "pay_median": 9810,
+   "odds_fair": 237.9,
+   "n": 291
+  },
+  "4-6-3": {
+   "base_rate": 0.002005,
+   "roi": 0.494,
+   "roi_raw": 0.4257,
+   "pay_median": 10730,
+   "odds_fair": 374.2,
+   "n": 185
+  },
+  "4-6-5": {
+   "base_rate": 0.003359,
+   "roi": 0.5645,
+   "roi_raw": 0.5491,
+   "pay_median": 9260,
+   "odds_fair": 223.3,
+   "n": 310
+  },
+  "5-1-2": {
+   "base_rate": 0.006165,
+   "roi": 0.6425,
+   "roi_raw": 0.6486,
+   "pay_median": 5840,
+   "odds_fair": 121.7,
+   "n": 569
+  },
+  "5-1-3": {
+   "base_rate": 0.005147,
+   "roi": 0.628,
+   "roi_raw": 0.6338,
+   "pay_median": 7270,
+   "odds_fair": 145.7,
+   "n": 475
+  },
+  "5-1-4": {
+   "base_rate": 0.005136,
+   "roi": 0.7369,
+   "roi_raw": 0.7888,
+   "pay_median": 9475,
+   "odds_fair": 146.0,
+   "n": 474
+  },
+  "5-1-6": {
+   "base_rate": 0.004963,
+   "roi": 0.6549,
+   "roi_raw": 0.6736,
+   "pay_median": 7885,
+   "odds_fair": 151.1,
+   "n": 458
+  },
+  "5-2-1": {
+   "base_rate": 0.004085,
+   "roi": 0.6152,
+   "roi_raw": 0.6232,
+   "pay_median": 9200,
+   "odds_fair": 183.6,
+   "n": 377
+  },
+  "5-2-3": {
+   "base_rate": 0.002525,
+   "roi": 0.5982,
+   "roi_raw": 0.6213,
+   "pay_median": 12470,
+   "odds_fair": 297.1,
+   "n": 233
+  },
+  "5-2-4": {
+   "base_rate": 0.00221,
+   "roi": 0.5905,
+   "roi_raw": 0.6172,
+   "pay_median": 13940,
+   "odds_fair": 339.3,
+   "n": 204
+  },
+  "5-2-6": {
+   "base_rate": 0.002254,
+   "roi": 0.5728,
+   "roi_raw": 0.581,
+   "pay_median": 13085,
+   "odds_fair": 332.8,
+   "n": 208
+  },
+  "5-3-1": {
+   "base_rate": 0.00272,
+   "roi": 0.572,
+   "roi_raw": 0.5692,
+   "pay_median": 12670,
+   "odds_fair": 275.8,
+   "n": 251
+  },
+  "5-3-2": {
+   "base_rate": 0.002178,
+   "roi": 0.5916,
+   "roi_raw": 0.6208,
+   "pay_median": 14840,
+   "odds_fair": 344.4,
+   "n": 201
+  },
+  "5-3-4": {
+   "base_rate": 0.001864,
+   "roi": 0.5222,
+   "roi_raw": 0.4866,
+   "pay_median": 13160,
+   "odds_fair": 402.4,
+   "n": 172
+  },
+  "5-3-6": {
+   "base_rate": 0.00208,
+   "roi": 0.6304,
+   "roi_raw": 0.7042,
+   "pay_median": 16125,
+   "odds_fair": 360.5,
+   "n": 192
+  },
+  "5-4-1": {
+   "base_rate": 0.003446,
+   "roi": 0.6317,
+   "roi_raw": 0.658,
+   "pay_median": 11010,
+   "odds_fair": 217.7,
+   "n": 318
+  },
+  "5-4-2": {
+   "base_rate": 0.002243,
+   "roi": 0.4979,
+   "roi_raw": 0.434,
+   "pay_median": 11430,
+   "odds_fair": 334.4,
+   "n": 207
+  },
+  "5-4-3": {
+   "base_rate": 0.002124,
+   "roi": 0.581,
+   "roi_raw": 0.6017,
+   "pay_median": 15135,
+   "odds_fair": 353.2,
+   "n": 196
+  },
+  "5-4-6": {
+   "base_rate": 0.002752,
+   "roi": 0.6176,
+   "roi_raw": 0.65,
+   "pay_median": 13625,
+   "odds_fair": 272.5,
+   "n": 254
+  },
+  "5-6-1": {
+   "base_rate": 0.002709,
+   "roi": 0.5729,
+   "roi_raw": 0.5708,
+   "pay_median": 11000,
+   "odds_fair": 276.9,
+   "n": 250
+  },
+  "5-6-2": {
+   "base_rate": 0.002015,
+   "roi": 0.5764,
+   "roi_raw": 0.5965,
+   "pay_median": 12975,
+   "odds_fair": 372.1,
+   "n": 186
+  },
+  "5-6-3": {
+   "base_rate": 0.001419,
+   "roi": 0.4909,
+   "roi_raw": 0.4213,
+   "pay_median": 11810,
+   "odds_fair": 528.4,
+   "n": 131
+  },
+  "5-6-4": {
+   "base_rate": 0.001344,
+   "roi": 0.484,
+   "roi_raw": 0.4049,
+   "pay_median": 22335,
+   "odds_fair": 558.2,
+   "n": 124
+  },
+  "6-1-2": {
+   "base_rate": 0.003619,
+   "roi": 0.6427,
+   "roi_raw": 0.6725,
+   "pay_median": 7315,
+   "odds_fair": 207.2,
+   "n": 334
+  },
+  "6-1-3": {
+   "base_rate": 0.002817,
+   "roi": 0.6065,
+   "roi_raw": 0.6285,
+   "pay_median": 7510,
+   "odds_fair": 266.2,
+   "n": 260
+  },
+  "6-1-4": {
+   "base_rate": 0.002405,
+   "roi": 0.5667,
+   "roi_raw": 0.5654,
+   "pay_median": 10345,
+   "odds_fair": 311.8,
+   "n": 222
+  },
+  "6-1-5": {
+   "base_rate": 0.001853,
+   "roi": 0.5272,
+   "roi_raw": 0.4976,
+   "pay_median": 11470,
+   "odds_fair": 404.8,
+   "n": 171
+  },
+  "6-2-1": {
+   "base_rate": 0.002265,
+   "roi": 0.567,
+   "roi_raw": 0.5692,
+   "pay_median": 10650,
+   "odds_fair": 331.2,
+   "n": 209
+  },
+  "6-2-3": {
+   "base_rate": 0.001734,
+   "roi": 0.5309,
+   "roi_raw": 0.5088,
+   "pay_median": 8845,
+   "odds_fair": 432.6,
+   "n": 160
+  },
+  "6-2-4": {
+   "base_rate": 0.001246,
+   "roi": 0.4898,
+   "roi_raw": 0.4222,
+   "pay_median": 18100,
+   "odds_fair": 601.9,
+   "n": 115
+  },
+  "6-2-5": {
+   "base_rate": 0.000986,
+   "roi": 0.4987,
+   "roi_raw": 0.4642,
+   "pay_median": 14420,
+   "odds_fair": 760.6,
+   "n": 91
+  },
+  "6-3-1": {
+   "base_rate": 0.001766,
+   "roi": 0.4984,
+   "roi_raw": 0.4355,
+   "pay_median": 10040,
+   "odds_fair": 424.7,
+   "n": 163
+  },
+  "6-3-2": {
+   "base_rate": 0.0013,
+   "roi": 0.5094,
+   "roi_raw": 0.4733,
+   "pay_median": 13465,
+   "odds_fair": 576.8,
+   "n": 120
+  },
+  "6-3-4": {
+   "base_rate": 0.001019,
+   "roi": 0.5062,
+   "roi_raw": 0.4846,
+   "pay_median": 19870,
+   "odds_fair": 736.4,
+   "n": 94
+  },
+  "6-3-5": {
+   "base_rate": 0.000823,
+   "roi": 0.4515,
+   "roi_raw": 0.3145,
+   "pay_median": 13125,
+   "odds_fair": 910.8,
+   "n": 76
+  },
+  "6-4-1": {
+   "base_rate": 0.00156,
+   "roi": 0.5486,
+   "roi_raw": 0.5576,
+   "pay_median": 11775,
+   "odds_fair": 480.7,
+   "n": 144
+  },
+  "6-4-2": {
+   "base_rate": 0.001528,
+   "roi": 0.5874,
+   "roi_raw": 0.6534,
+   "pay_median": 13050,
+   "odds_fair": 490.9,
+   "n": 141
+  },
+  "6-4-3": {
+   "base_rate": 0.00091,
+   "roi": 0.4571,
+   "roi_raw": 0.332,
+   "pay_median": 16465,
+   "odds_fair": 824.0,
+   "n": 84
+  },
+  "6-4-5": {
+   "base_rate": 0.001105,
+   "roi": 0.4914,
+   "roi_raw": 0.4328,
+   "pay_median": 18890,
+   "odds_fair": 678.6,
+   "n": 102
+  },
+  "6-5-1": {
+   "base_rate": 0.001181,
+   "roi": 0.5048,
+   "roi_raw": 0.4671,
+   "pay_median": 19910,
+   "odds_fair": 635.0,
+   "n": 109
+  },
+  "6-5-2": {
+   "base_rate": 0.000813,
+   "roi": 0.4628,
+   "roi_raw": 0.3562,
+   "pay_median": 19710,
+   "odds_fair": 922.9,
+   "n": 75
+  },
+  "6-5-3": {
+   "base_rate": 0.000704,
+   "roi": 0.4644,
+   "roi_raw": 0.3727,
+   "pay_median": 26030,
+   "odds_fair": 1064.9,
+   "n": 65
+  },
+  "6-5-4": {
+   "base_rate": 0.000813,
+   "roi": 0.4833,
+   "roi_raw": 0.4314,
+   "pay_median": 25860,
+   "odds_fair": 922.9,
+   "n": 75
+  }
+ }
+}

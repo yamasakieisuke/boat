@@ -45,7 +45,7 @@ OUT_DIR = BASE_DIR / "data" / "techniques"
 # この差は決定的。
 API_V1 = "https://boatraceopenapi.github.io/api/v1/{y}/{d}.json"
 API_V2 = "https://boatraceopenapi.github.io/results/v2/{y}/{d}.json"
-UA = {"User-Agent": "boat-import/1.0 (personal research; contact: ask11nl@gmail.com)"}
+UA = {"User-Agent": "boat-import/1.0 (personal research)"}
 V1_START = datetime.date(2026, 1, 1)
 # results/v2 は決まり手を数値コードで持つ。対応は api/v1 の
 # technique_number / technique_number_source を突き合わせて確認済み。

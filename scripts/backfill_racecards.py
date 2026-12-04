@@ -63,7 +63,7 @@ CONFIG_PATH = BOAT_DIR / "config.json"
 
 DEFAULT_USER_AGENT = (
     "boat-backfill/1.0 (personal backtest data recovery; "
-    "contact: ask11nl@gmail.com) python-requests"
+    "personal backtest data) python-requests"
 )
 
 # 既定値はすべて安全側に倒す

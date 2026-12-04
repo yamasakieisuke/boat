@@ -50,7 +50,7 @@ import requests
 BASE_DIR = Path(__file__).resolve().parent.parent
 OUT_DIR = BASE_DIR / "data" / "previews"
 API = "https://boatraceopenapi.github.io/previews/v2/{y}/{d}.json"
-UA = {"User-Agent": "boat-import/1.0 (personal research; contact: ask11nl@gmail.com)"}
+UA = {"User-Agent": "boat-import/1.0 (personal research)"}
 
 
 # race_weather_number の対応。公式表示に合わせる。

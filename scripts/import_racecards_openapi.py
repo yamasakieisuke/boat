@@ -41,7 +41,7 @@ import requests
 BASE_DIR = Path(__file__).resolve().parent.parent
 RACECARDS = BASE_DIR / "data" / "racecards"
 API = "https://boatraceopenapi.github.io/api/v1/{y}/{d}.json"
-UA = {"User-Agent": "boat-import/1.0 (personal backtest data; contact: ask11nl@gmail.com)"}
+UA = {"User-Agent": "boat-import/1.0 (personal backtest data)"}
 GRADE_FALLBACK = "B1"
 
 

@@ -2223,6 +2223,11 @@ def _save_prediction_log(jcd, date, race_no, scored, tide_data, bets=None,
         # v5.24: 展示/オッズが反映済みかのフラグ（verify で層別するため）
         "has_exhibition":     bool(exhibition_data),
         "has_odds":           bool(odds_data and odds_data.get("odds_3t")),
+        # 期待値を実オッズで出したのか経験的オッズで代替したのか。
+        # 混ざったまま集計すると「市場との乖離」と「ベース率との乖離」を
+        # 同じものとして扱ってしまうので、必ず分けて数えられるようにする。
+        "ev_source":          ("live_odds" if (odds_data and odds_data.get("odds_3t"))
+                               else ("combo_prior" if load_combo_odds_prior() else "none")),
         # 入力の有無を全部残す（2026-09-05）。
         # **補正が「効かなかった」のか「入力が無くて中立に落ちた」のかを
         # 事後に区別できなかった**のが、死んだロジックが何ヶ月も生き延びた原因。
@@ -3077,27 +3082,64 @@ def _calc_win_probs(scored: list) -> dict[str, float]:
     }
 
 
+_COMBO_PRIOR: dict | None = None
+
+
+def load_combo_odds_prior() -> dict:
+    """組番ごとの経験的オッズ（払戻履歴 92,292レース由来）を読む。
+
+    boatrace.jp が 403 になって実オッズが取れないときの代替。
+    生成は scripts/build_combo_odds_prior.py。無ければ空で返す
+    （期待値が None になるだけで、予想そのものは止めない）。
+    """
+    global _COMBO_PRIOR
+    if _COMBO_PRIOR is None:
+        d = load_json(DATA_DIR / "stats" / "combo_odds_prior.json") or {}
+        _COMBO_PRIOR = d.get("combos") or {}
+    return _COMBO_PRIOR
+
+
 def _calc_bet_ev(combo: str, scored: list, odds_data: dict | None) -> float | None:
     """
     3連単 combo（例: "1-2-3"）の期待値を計算する。
-    期待値 = P(combo) × odds(combo)
     P(combo) = P(A 1st) × P(B 2nd|A 1st) × P(C 3rd|A 1st,B 2nd) で近似
-    戻り値: 期待値 (None = オッズデータなし)
-    """
-    if not odds_data:
-        return None
-    odds_3t = odds_data.get("odds_3t", {})
-    if not odds_3t:
-        return None
 
+    実オッズが有るとき:   EV = P(combo) × odds(combo)
+    実オッズが無いとき:   EV = (P(combo) / base_rate) × roi
+      base_rate … その組番の過去的中率
+      roi       … その組番を盲打ちしたときの過去回収率
+
+    **2つは同じ尺度**（1.0 = 収支ゼロ）なので入れ替えても比較できる。
+    ⚠️ 後者は「市場より割安か」ではなく「平均より強く見ているか」を測る。
+       実オッズが無い以上、市場との乖離は原理的に測れない。
+       どちらを使ったかは pred.json の ev_source に残す。
+
+    戻り値: 期待値 (None = オッズも事前分布も無い)
+
+    ⚠️ **2026-12-04 時点でフォールバックは到達しない。** 呼び出し元2箇所
+       （_build_budget_plan / _cell_for_combo）が has_odds で閉じているため。
+       意図的に閉じたままにしている。理由:
+
+       この関数の確率が人気薄に強く偏っているのを実測した。1着は温度6.0の
+       ソフトマックス、2・3着は生スコア比例という不整合のせいで:
+
+           1-2-3  model 3.60%  実測 7.06%  → 0.51倍（本命を過小評価）
+           2-6-5  model 0.80%  実測 0.19%  → 4.22倍（人気薄を過大評価）
+
+       結果、EV上位20の過去的中率は0.51%（全体平均0.83%）。実オッズでも
+       同じ偏りが出るので**これは元からの欠陥で、代替オッズの問題ではない**。
+       一方で払戻履歴は「人気薄の回収率は45%、本命層は72%」と出ており、
+       EV配分は最も負ける側へ資金を寄せる向きに働く。
+       確率の校正を直してから開けること。開ける前に必ず
+       build_combo_odds_prior.py の base_rate と突き合わせて偏りを測る。
+    """
     parts = combo.split("-")
     if len(parts) != 3:
         return None
     a, b, c = parts[0], parts[1], parts[2]
-    key = a + b + c
-    odds = odds_3t.get(key)
-    if odds is None:
-        return None
+
+    odds_3t = (odds_data or {}).get("odds_3t") or {}
+    odds = odds_3t.get(a + b + c)
 
     probs = _calc_win_probs(scored)
     total_score = {str(r["waku"]): r["score"] for r in scored}
@@ -3114,7 +3156,19 @@ def _calc_bet_ev(combo: str, scored: list, odds_data: dict | None) -> float | No
     p_c_given_ab = remaining_c.get(c, 0.0) / sum_rem_c
 
     prob = p_a * p_b_given_a * p_c_given_ab
-    return round(prob * odds, 3)
+
+    if odds is not None:
+        return round(prob * odds, 3)
+
+    # 実オッズが無いので経験的オッズで代替する
+    d = load_combo_odds_prior().get(f"{a}-{b}-{c}")
+    if not d:
+        return None
+    base = d.get("base_rate") or 0.0
+    roi = d.get("roi")
+    if base <= 0 or roi is None:
+        return None
+    return round(prob / base * roi, 3)
 
 
 def _distribute_budget_inverse_odds(selected: list[dict], budget: int, unit: int = 100) -> list[int]:

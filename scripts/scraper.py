@@ -17,8 +17,17 @@ from pathlib import Path
 BASE_DIR = Path(__file__).parent.parent
 DATA_DIR = BASE_DIR / "data"
 
+# 以前はここに不完全な Mozilla 文字列（Chrome/Safari トークン欠落）を入れて
+# ブラウザを装っていた。装う理由が無いので素性を明かす形に変えた。
+# 一般的なクライアント名のみにする（連絡先メールは外部に送らない）。
+#
+# ⚠️ UA を変えても boatrace.jp の 403 は解消しない。2026-12-04 実測で、
+#    同一IP・同一UA・同時刻でも **curl は 200 / requests は 403**。
+#    つまり公式が見ているのは名乗りではなくクライアントの指紋
+#    （TLSハンドシェイク・ヘッダ構成）。requests 側を curl に似せるのは
+#    ボット検知の回避になるのでやらない。オッズの出所は別途検討する。
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    "User-Agent": "boat-import/1.0 (personal research)"
 }
 DEFAULT_RACE_FETCH_WORKERS = 4
 
