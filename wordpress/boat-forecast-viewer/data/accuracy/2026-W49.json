@@ -1,35 +1,45 @@
 {
   "week": "2026-W49",
   "date_from": "20261130",
-  "date_to": "20261205",
-  "generated_at": "2026-12-05T07:29:08",
+  "date_to": "20261206",
+  "generated_at": "2026-12-06T07:17:53",
   "overall": {
-    "total_races": 143,
-    "venues_with_data": 12,
-    "hit_1st": 90,
-    "hit_bet_any": 38,
-    "hit_bet1": 10,
-    "hit_bet2": 9,
-    "hit_bet3": 10,
-    "hit_honmei": 37,
-    "hit_others": 1,
+    "total_races": 311,
+    "venues_with_data": 20,
+    "hit_1st": 178,
+    "hit_bet_any": 76,
+    "hit_bet1": 25,
+    "hit_bet2": 21,
+    "hit_bet3": 13,
+    "hit_honmei": 74,
+    "hit_others": 2,
     "hit_taikou": 0,
     "hit_oshi": 0,
-    "hit_ana": 1,
-    "hit_1st_pct": 62.9,
-    "hit_bet_any_pct": 26.6,
-    "hit_bet1_pct": 7.0,
-    "hit_bet2_pct": 6.3,
-    "hit_bet3_pct": 7.0,
-    "hit_honmei_pct": 25.9,
-    "hit_others_pct": 0.7,
+    "hit_ana": 2,
+    "hit_1st_pct": 57.2,
+    "hit_bet_any_pct": 24.4,
+    "hit_bet1_pct": 8.0,
+    "hit_bet2_pct": 6.8,
+    "hit_bet3_pct": 4.2,
+    "hit_honmei_pct": 23.8,
+    "hit_others_pct": 0.6,
     "hit_taikou_pct": 0.0,
     "hit_oshi_pct": 0.0,
-    "hit_ana_pct": 0.7,
-    "avg_rank": 2.52,
-    "roi_pct": 133.9
+    "hit_ana_pct": 0.6,
+    "avg_rank": 3.21,
+    "roi_pct": 102.2
   },
   "by_venue": [
+    {
+      "jcd": "12",
+      "name": "住之江",
+      "n": 12,
+      "hit_1st_pct": 75.0,
+      "hit_bet_any_pct": 41.7,
+      "hit_honmei_pct": 41.7,
+      "roi_pct": 102.1,
+      "avg_rank": 1.67
+    },
     {
       "jcd": "14",
       "name": "鳴門",
@@ -41,34 +51,64 @@
       "avg_rank": 1.33
     },
     {
-      "jcd": "19",
-      "name": "下関",
-      "n": 12,
-      "hit_1st_pct": 75.0,
-      "hit_bet_any_pct": 41.7,
-      "hit_honmei_pct": 41.7,
-      "roi_pct": 134.5,
-      "avg_rank": 1.5
-    },
-    {
-      "jcd": "24",
-      "name": "大村",
-      "n": 12,
-      "hit_1st_pct": 83.3,
-      "hit_bet_any_pct": 41.7,
-      "hit_honmei_pct": 41.7,
-      "roi_pct": 93.1,
-      "avg_rank": 1.17
-    },
-    {
-      "jcd": "02",
-      "name": "戸田",
+      "jcd": "08",
+      "name": "常滑",
       "n": 12,
       "hit_1st_pct": 50.0,
       "hit_bet_any_pct": 33.3,
       "hit_honmei_pct": 33.3,
-      "roi_pct": 222.3,
-      "avg_rank": 2.67
+      "roi_pct": 101.3,
+      "avg_rank": 2.33
+    },
+    {
+      "jcd": "17",
+      "name": "宮島",
+      "n": 12,
+      "hit_1st_pct": 75.0,
+      "hit_bet_any_pct": 33.3,
+      "hit_honmei_pct": 33.3,
+      "roi_pct": 62.9,
+      "avg_rank": 1.75
+    },
+    {
+      "jcd": "18",
+      "name": "徳山",
+      "n": 12,
+      "hit_1st_pct": 66.7,
+      "hit_bet_any_pct": 33.3,
+      "hit_honmei_pct": 33.3,
+      "roi_pct": 58.5,
+      "avg_rank": 9.5
+    },
+    {
+      "jcd": "19",
+      "name": "下関",
+      "n": 24,
+      "hit_1st_pct": 58.3,
+      "hit_bet_any_pct": 33.3,
+      "hit_honmei_pct": 33.3,
+      "roi_pct": 121.1,
+      "avg_rank": 1.79
+    },
+    {
+      "jcd": "24",
+      "name": "大村",
+      "n": 24,
+      "hit_1st_pct": 75.0,
+      "hit_bet_any_pct": 33.3,
+      "hit_honmei_pct": 33.3,
+      "roi_pct": 111.8,
+      "avg_rank": 1.46
+    },
+    {
+      "jcd": "15",
+      "name": "丸亀",
+      "n": 23,
+      "hit_1st_pct": 47.8,
+      "hit_bet_any_pct": 26.1,
+      "hit_honmei_pct": 21.7,
+      "roi_pct": 112.5,
+      "avg_rank": 2.26
     },
     {
       "jcd": "05",
@@ -101,34 +141,44 @@
       "avg_rank": 1.33
     },
     {
-      "jcd": "23",
-      "name": "唐津",
+      "jcd": "20",
+      "name": "若松",
       "n": 12,
-      "hit_1st_pct": 50.0,
+      "hit_1st_pct": 75.0,
       "hit_bet_any_pct": 25.0,
-      "hit_honmei_pct": 25.0,
-      "roi_pct": 82.4,
-      "avg_rank": 1.92
+      "hit_honmei_pct": 16.7,
+      "roi_pct": 282.0,
+      "avg_rank": 1.42
     },
     {
-      "jcd": "15",
-      "name": "丸亀",
-      "n": 11,
-      "hit_1st_pct": 54.5,
-      "hit_bet_any_pct": 18.2,
-      "hit_honmei_pct": 9.1,
-      "roi_pct": 154.9,
-      "avg_rank": 2.0
+      "jcd": "21",
+      "name": "芦屋",
+      "n": 12,
+      "hit_1st_pct": 75.0,
+      "hit_bet_any_pct": 25.0,
+      "hit_honmei_pct": 25.0,
+      "roi_pct": 52.1,
+      "avg_rank": 1.75
     },
     {
       "jcd": "03",
       "name": "江戸川",
-      "n": 12,
+      "n": 24,
+      "hit_1st_pct": 29.2,
+      "hit_bet_any_pct": 20.8,
+      "hit_honmei_pct": 20.8,
+      "roi_pct": 318.3,
+      "avg_rank": 10.58
+    },
+    {
+      "jcd": "02",
+      "name": "戸田",
+      "n": 24,
       "hit_1st_pct": 33.3,
       "hit_bet_any_pct": 16.7,
       "hit_honmei_pct": 16.7,
-      "roi_pct": 587.7,
-      "avg_rank": 10.92
+      "roi_pct": 108.3,
+      "avg_rank": 2.75
     },
     {
       "jcd": "07",
@@ -141,6 +191,16 @@
       "avg_rank": 1.33
     },
     {
+      "jcd": "23",
+      "name": "唐津",
+      "n": 24,
+      "hit_1st_pct": 41.7,
+      "hit_bet_any_pct": 12.5,
+      "hit_honmei_pct": 12.5,
+      "roi_pct": 41.9,
+      "avg_rank": 6.17
+    },
+    {
       "jcd": "01",
       "name": "桐生",
       "n": 12,
@@ -149,32 +209,52 @@
       "hit_honmei_pct": 8.3,
       "roi_pct": 7.2,
       "avg_rank": 2.58
+    },
+    {
+      "jcd": "11",
+      "name": "びわこ",
+      "n": 12,
+      "hit_1st_pct": 33.3,
+      "hit_bet_any_pct": 8.3,
+      "hit_honmei_pct": 8.3,
+      "roi_pct": 12.4,
+      "avg_rank": 3.0
+    },
+    {
+      "jcd": "22",
+      "name": "福岡",
+      "n": 12,
+      "hit_1st_pct": 58.3,
+      "hit_bet_any_pct": 8.3,
+      "hit_honmei_pct": 8.3,
+      "roi_pct": 22.1,
+      "avg_rank": 1.92
     }
   ],
   "by_pattern": {
     "2差し": {
-      "triggered": 62,
-      "triggered_hit": 16,
-      "applied": 45,
-      "applied_hit": 14,
-      "triggered_hit_pct": 25.8,
-      "applied_hit_pct": 31.1
+      "triggered": 145,
+      "triggered_hit": 35,
+      "applied": 101,
+      "applied_hit": 31,
+      "triggered_hit_pct": 24.1,
+      "applied_hit_pct": 30.7
     },
     "3カド": {
-      "triggered": 36,
-      "triggered_hit": 7,
-      "applied": 16,
-      "applied_hit": 3,
-      "triggered_hit_pct": 19.4,
-      "applied_hit_pct": 18.8
+      "triggered": 73,
+      "triggered_hit": 17,
+      "applied": 27,
+      "applied_hit": 6,
+      "triggered_hit_pct": 23.3,
+      "applied_hit_pct": 22.2
     },
     "4カドまくり": {
-      "triggered": 26,
-      "triggered_hit": 6,
-      "applied": 18,
-      "applied_hit": 4,
-      "triggered_hit_pct": 23.1,
-      "applied_hit_pct": 22.2
+      "triggered": 43,
+      "triggered_hit": 10,
+      "applied": 28,
+      "applied_hit": 5,
+      "triggered_hit_pct": 23.3,
+      "applied_hit_pct": 17.9
     },
     "外差し": {
       "triggered": 0,
@@ -187,11 +267,11 @@
   },
   "by_series_band": {
     "0走(初日)": {
-      "n": 143,
-      "honmei_hit": 37,
+      "n": 311,
+      "honmei_hit": 74,
       "top2_rt_sum": 0.0,
       "avg_rk_sum": 0.0,
-      "honmei_hit_pct": 25.9,
+      "honmei_hit_pct": 23.8,
       "avg_top2_rt": 0.0,
       "avg_rk": 0.0
     },
@@ -225,75 +305,75 @@
   },
   "by_version": {
     "v5.30": {
-      "n": 143,
-      "total": 143,
-      "hit_bet_any": 38,
-      "hit_bet_any_pct": 26.6,
-      "hit_honmei": 37,
-      "hit_honmei_pct": 25.9,
-      "points": 661,
-      "payout": 88540,
-      "roi_pct": 133.9
+      "n": 311,
+      "total": 311,
+      "hit_bet_any": 76,
+      "hit_bet_any_pct": 24.4,
+      "hit_honmei": 74,
+      "hit_honmei_pct": 23.8,
+      "points": 1449,
+      "payout": 148050,
+      "roi_pct": 102.2
     }
   },
   "roi": {
     "unit": 100,
-    "points": 661,
-    "stake": 66100,
-    "payout": 88540,
-    "roi_pct": 133.9,
-    "points_per_race": 4.62,
+    "points": 1449,
+    "stake": 144900,
+    "payout": 148050,
+    "roi_pct": 102.2,
+    "points_per_race": 4.66,
     "by_tier": {
       "本命": {
-        "points": 572,
-        "hits": 37,
-        "payout": 81560,
-        "hit_pct": 6.47,
-        "roi_pct": 142.6
+        "points": 1244,
+        "hits": 74,
+        "payout": 126490,
+        "hit_pct": 5.95,
+        "roi_pct": 101.7
       },
       "穴": {
-        "points": 89,
-        "hits": 1,
-        "payout": 6980,
-        "hit_pct": 1.12,
-        "roi_pct": 78.4
+        "points": 205,
+        "hits": 2,
+        "payout": 21560,
+        "hit_pct": 0.98,
+        "roi_pct": 105.2
       }
     },
     "by_cell": {
       "本命#1": {
-        "points": 143,
-        "hits": 10,
-        "payout": 9540,
-        "hit_pct": 6.99,
-        "roi_pct": 66.7
+        "points": 311,
+        "hits": 25,
+        "payout": 26020,
+        "hit_pct": 8.04,
+        "roi_pct": 83.7
       },
       "本命#2": {
-        "points": 143,
-        "hits": 9,
-        "payout": 9600,
-        "hit_pct": 6.29,
-        "roi_pct": 67.1
+        "points": 311,
+        "hits": 21,
+        "payout": 19170,
+        "hit_pct": 6.75,
+        "roi_pct": 61.6
       },
       "本命#3": {
-        "points": 143,
-        "hits": 10,
-        "payout": 14900,
-        "hit_pct": 6.99,
-        "roi_pct": 104.2
+        "points": 311,
+        "hits": 13,
+        "payout": 17890,
+        "hit_pct": 4.18,
+        "roi_pct": 57.5
       },
       "本命#4": {
-        "points": 143,
-        "hits": 8,
-        "payout": 47520,
-        "hit_pct": 5.59,
-        "roi_pct": 332.3
+        "points": 311,
+        "hits": 15,
+        "payout": 63410,
+        "hit_pct": 4.82,
+        "roi_pct": 203.9
       },
       "穴#1": {
-        "points": 89,
-        "hits": 1,
-        "payout": 6980,
-        "hit_pct": 1.12,
-        "roi_pct": 78.4
+        "points": 205,
+        "hits": 2,
+        "payout": 21560,
+        "hit_pct": 0.98,
+        "roi_pct": 105.2
       }
     },
     "hit_pop_median": null,

@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-05T07:29:08",
- "date_from": "20261128",
- "date_to": "20261205",
- "races": 144,
+ "generated_at": "2026-12-06T07:17:53",
+ "date_from": "20261129",
+ "date_to": "20261206",
+ "races": 312,
  "score_components": {
   "boat_2rate": {
    "min": 0.0,
-   "max": 0.013,
-   "stdev": 0.002363
+   "max": 0.02,
+   "stdev": 0.001995
   },
   "comment_score": {
    "min": 0.0045,
    "max": 0.03,
-   "stdev": 0.001953
+   "stdev": 0.001853
   },
   "course_advantage": {
-   "min": 0.01438,
-   "max": 0.29218,
-   "stdev": 0.055122
+   "min": 0.0125,
+   "max": 0.30285,
+   "stdev": 0.057085
   },
   "exhibition_score": {
    "min": 0.012,
    "max": 0.048,
-   "stdev": 0.009145
+   "stdev": 0.009289
   },
   "female_factor": {
    "min": 0.01,
@@ -31,28 +31,28 @@
   },
   "global_win_rate": {
    "min": 0.0,
-   "max": 0.04165,
-   "stdev": 0.009236
+   "max": 0.04412,
+   "stdev": 0.009134
   },
   "grade_bonus": {
    "min": 0.0125,
    "max": 0.05,
-   "stdev": 0.011486
+   "stdev": 0.011535
   },
   "hist_waku_score": {
    "min": 0.0,
    "max": 0.09,
-   "stdev": 0.034101
+   "stdev": 0.034105
   },
   "local_win_rate": {
    "min": 0.0,
    "max": 0.07567,
-   "stdev": 0.010029
+   "stdev": 0.009648
   },
   "motor_2rate": {
-   "min": 0.01588,
-   "max": 0.04188,
-   "stdev": 0.004277
+   "min": 0.00968,
+   "max": 0.05004,
+   "stdev": 0.004913
   },
   "series_score": {
    "min": 0.01,
@@ -61,17 +61,17 @@
   },
   "st_score": {
    "min": 0.0,
-   "max": 0.137,
-   "stdev": 0.021321
+   "max": 0.14,
+   "stdev": 0.021181
   },
   "wall_score": {
    "min": -0.06,
    "max": 0.06,
-   "stdev": 0.033625
+   "stdev": 0.033432
   }
  },
  "input_rates": {
-  "comments": 0.25,
+  "comments": 0.2308,
   "engine_report": 0.0,
   "exhibition": 0.0,
   "motor_stats": 1.0,
@@ -79,7 +79,7 @@
   "pitreport": 0.0,
   "player_review": 0.0,
   "player_stats": 1.0,
-  "tide": 0.6667,
+  "tide": 0.7308,
   "weather": 0.0,
   "weather_file": 1.0
  },
@@ -90,7 +90,6 @@
   "入力 exhibition の取得率が 0%（期待 50%以上）",
   "入力 odds の取得率が 0%（期待 40%以上）",
   "入力 pitreport の取得率が 0%（期待 20%以上）",
-  "入力 tide の取得率が 67%（期待 70%以上）",
   "風速が非ゼロのレースが 0% しかない（公式のHTML構造が変わった疑い）"
  ]
 }
