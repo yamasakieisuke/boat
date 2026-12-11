@@ -341818,7 +341818,290 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
+    "jcd": "02",
+    "date_from": "20261210",
+    "date_to": "20261210",
+    "total_races": 12,
+    "hit_bet_any": 2,
+    "criteria_stats": {
+      "is_rough": {
+        "荒れ判定あり": {
+          "races": 11,
+          "hits": 1,
+          "points": 49,
+          "payout": 800,
+          "w1_won": 7
+        },
+        "荒れ判定なし": {
+          "races": 1,
+          "hits": 1,
+          "points": 4,
+          "payout": 320,
+          "w1_won": 1
+        }
+      },
+      "confidence": {
+        "60-69%": {
+          "races": 2,
+          "hits": 0,
+          "points": 8,
+          "payout": 0,
+          "w1_won": 1
+        },
+        "50-59%": {
+          "races": 7,
+          "hits": 0,
+          "points": 33,
+          "payout": 0,
+          "w1_won": 4
+        },
+        "70-79%": {
+          "races": 3,
+          "hits": 2,
+          "points": 12,
+          "payout": 1120,
+          "w1_won": 3
+        }
+      },
+      "sink_risk": {
+        "0.65〜": {
+          "races": 9,
+          "hits": 0,
+          "points": 41,
+          "payout": 0,
+          "w1_won": 5
+        },
+        "0.55-0.65": {
+          "races": 2,
+          "hits": 1,
+          "points": 8,
+          "payout": 800,
+          "w1_won": 2
+        },
+        "0.35-0.45": {
+          "races": 1,
+          "hits": 1,
+          "points": 4,
+          "payout": 320,
+          "w1_won": 1
+        }
+      },
+      "race_category": {
+        "qualifier": {
+          "races": 6,
+          "hits": 0,
+          "points": 28,
+          "payout": 0,
+          "w1_won": 3
+        },
+        "kikaku": {
+          "races": 2,
+          "hits": 1,
+          "points": 8,
+          "payout": 320,
+          "w1_won": 2
+        },
+        "general": {
+          "races": 2,
+          "hits": 0,
+          "points": 9,
+          "payout": 0,
+          "w1_won": 1
+        },
+        "senbatsu": {
+          "races": 2,
+          "hits": 1,
+          "points": 8,
+          "payout": 800,
+          "w1_won": 2
+        }
+      }
+    },
+    "hit_nonstd": 1,
+    "nonstd_races": 9,
+    "hit_nonstd_pct": 11.1,
+    "hit_1st": 7,
+    "hit_bet1": 1,
+    "hit_bet2": 0,
+    "hit_bet3": 0,
+    "hit_honmei": 2,
+    "hit_others": 0,
+    "hit_taikou": 0,
+    "hit_oshi": 0,
+    "hit_ana": 0,
+    "hit_honmei_pct": 16.7,
+    "hit_others_pct": 0.0,
+    "hit_taikou_pct": 0.0,
+    "hit_oshi_pct": 0.0,
+    "hit_ana_pct": 0.0,
+    "avg_rank": 2.25,
+    "hit_1st_pct": 58.3,
+    "hit_bet_any_pct": 16.7,
+    "hit_bet1_pct": 8.3,
+    "monthly": {
+      "202612": {
+        "total": 12,
+        "hit_1st_pct": 58.3,
+        "hit_bet_any_pct": 16.7
+      }
+    },
+    "pattern_stats": {
+      "2差し": {
+        "triggered": 7,
+        "triggered_hit": 0,
+        "applied": 3,
+        "applied_hit": 0
+      },
+      "3カド": {
+        "triggered": 3,
+        "triggered_hit": 0,
+        "applied": 1,
+        "applied_hit": 0
+      },
+      "4カドまくり": {
+        "triggered": 1,
+        "triggered_hit": 0,
+        "applied": 1,
+        "applied_hit": 0
+      },
+      "外差し": {
+        "triggered": 0,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      }
+    },
+    "series_stats": {
+      "0走(初日)": {
+        "n": 12,
+        "honmei_hit": 2,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "1-3走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "4-6走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "7走+": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      }
+    },
+    "version_stats": {
+      "v5.30": {
+        "total": 12,
+        "hit_bet_any": 2,
+        "hit_honmei": 2,
+        "points": 53,
+        "payout": 1120,
+        "nonstd_total": 9,
+        "hit_nonstd": 1
+      }
+    },
+    "shadow_pairs": {},
+    "roi": {
+      "unit": 100,
+      "points": 53,
+      "stake": 5300,
+      "payout": 1120,
+      "roi_pct": 21.1,
+      "points_per_race": 4.42,
+      "by_tier": {
+        "本命": {
+          "points": 48,
+          "hits": 2,
+          "payout": 1120,
+          "hit_pct": 4.17,
+          "roi_pct": 23.3
+        },
+        "穴": {
+          "points": 5,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "by_cell": {
+        "本命#1": {
+          "points": 12,
+          "hits": 1,
+          "payout": 320,
+          "hit_pct": 8.33,
+          "roi_pct": 26.7
+        },
+        "本命#2": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "本命#3": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "本命#4": {
+          "points": 12,
+          "hits": 1,
+          "payout": 800,
+          "hit_pct": 8.33,
+          "roi_pct": 66.7
+        },
+        "穴#1": {
+          "points": 5,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "hit_pop_median": null,
+      "hit_pop_dist": {
+        "1-3": 0,
+        "4-10": 0,
+        "11-30": 0,
+        "31+": 0
+      }
+    },
+    "roi_pct": 21.1,
+    "update_effect": {
+      "before": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      },
+      "after": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-11",
     "jcd": "02",
     "date_from": "20261209",
     "date_to": "20261209",
@@ -342101,7 +342384,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "02",
     "date_from": "20261206",
     "date_to": "20261206",
@@ -342384,7 +342667,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "02",
     "date_from": "20261205",
     "date_to": "20261205",
@@ -342667,7 +342950,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "03",
     "date_from": "20261207",
     "date_to": "20261207",
@@ -342936,7 +343219,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "03",
     "date_from": "20261206",
     "date_to": "20261206",
@@ -343205,7 +343488,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "03",
     "date_from": "20261205",
     "date_to": "20261205",
@@ -343474,7 +343757,290 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
+    "jcd": "05",
+    "date_from": "20261210",
+    "date_to": "20261210",
+    "total_races": 12,
+    "hit_bet_any": 3,
+    "criteria_stats": {
+      "is_rough": {
+        "荒れ判定あり": {
+          "races": 8,
+          "hits": 1,
+          "points": 34,
+          "payout": 550,
+          "w1_won": 3
+        },
+        "荒れ判定なし": {
+          "races": 4,
+          "hits": 2,
+          "points": 18,
+          "payout": 2010,
+          "w1_won": 4
+        }
+      },
+      "confidence": {
+        "70-79%": {
+          "races": 6,
+          "hits": 2,
+          "points": 26,
+          "payout": 2010,
+          "w1_won": 4
+        },
+        "60-69%": {
+          "races": 3,
+          "hits": 1,
+          "points": 12,
+          "payout": 550,
+          "w1_won": 1
+        },
+        "50-59%": {
+          "races": 3,
+          "hits": 0,
+          "points": 14,
+          "payout": 0,
+          "w1_won": 2
+        }
+      },
+      "sink_risk": {
+        "0.55-0.65": {
+          "races": 4,
+          "hits": 1,
+          "points": 17,
+          "payout": 550,
+          "w1_won": 1
+        },
+        "0.65〜": {
+          "races": 4,
+          "hits": 0,
+          "points": 17,
+          "payout": 0,
+          "w1_won": 2
+        },
+        "〜0.35": {
+          "races": 2,
+          "hits": 0,
+          "points": 9,
+          "payout": 0,
+          "w1_won": 2
+        },
+        "0.35-0.45": {
+          "races": 1,
+          "hits": 1,
+          "points": 5,
+          "payout": 800,
+          "w1_won": 1
+        },
+        "0.45-0.55": {
+          "races": 1,
+          "hits": 1,
+          "points": 4,
+          "payout": 1210,
+          "w1_won": 1
+        }
+      },
+      "race_category": {
+        "qualifier": {
+          "races": 10,
+          "hits": 2,
+          "points": 43,
+          "payout": 1350,
+          "w1_won": 5
+        },
+        "senbatsu": {
+          "races": 2,
+          "hits": 1,
+          "points": 9,
+          "payout": 1210,
+          "w1_won": 2
+        }
+      }
+    },
+    "hit_nonstd": 1,
+    "nonstd_races": 7,
+    "hit_nonstd_pct": 14.3,
+    "hit_1st": 7,
+    "hit_bet1": 2,
+    "hit_bet2": 0,
+    "hit_bet3": 1,
+    "hit_honmei": 3,
+    "hit_others": 0,
+    "hit_taikou": 0,
+    "hit_oshi": 0,
+    "hit_ana": 0,
+    "hit_honmei_pct": 25.0,
+    "hit_others_pct": 0.0,
+    "hit_taikou_pct": 0.0,
+    "hit_oshi_pct": 0.0,
+    "hit_ana_pct": 0.0,
+    "avg_rank": 1.83,
+    "hit_1st_pct": 58.3,
+    "hit_bet_any_pct": 25.0,
+    "hit_bet1_pct": 16.7,
+    "monthly": {
+      "202612": {
+        "total": 12,
+        "hit_1st_pct": 58.3,
+        "hit_bet_any_pct": 25.0
+      }
+    },
+    "pattern_stats": {
+      "2差し": {
+        "triggered": 7,
+        "triggered_hit": 2,
+        "applied": 5,
+        "applied_hit": 1
+      },
+      "3カド": {
+        "triggered": 4,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      },
+      "4カドまくり": {
+        "triggered": 0,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      },
+      "外差し": {
+        "triggered": 0,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      }
+    },
+    "series_stats": {
+      "0走(初日)": {
+        "n": 12,
+        "honmei_hit": 3,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "1-3走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "4-6走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "7走+": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      }
+    },
+    "version_stats": {
+      "v5.30": {
+        "total": 12,
+        "hit_bet_any": 3,
+        "hit_honmei": 3,
+        "points": 52,
+        "payout": 2560,
+        "nonstd_total": 7,
+        "hit_nonstd": 1
+      }
+    },
+    "shadow_pairs": {},
+    "roi": {
+      "unit": 100,
+      "points": 52,
+      "stake": 5200,
+      "payout": 2560,
+      "roi_pct": 49.2,
+      "points_per_race": 4.33,
+      "by_tier": {
+        "本命": {
+          "points": 48,
+          "hits": 3,
+          "payout": 2560,
+          "hit_pct": 6.25,
+          "roi_pct": 53.3
+        },
+        "穴": {
+          "points": 4,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "by_cell": {
+        "本命#1": {
+          "points": 12,
+          "hits": 2,
+          "payout": 1350,
+          "hit_pct": 16.67,
+          "roi_pct": 112.5
+        },
+        "本命#2": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "本命#3": {
+          "points": 12,
+          "hits": 1,
+          "payout": 1210,
+          "hit_pct": 8.33,
+          "roi_pct": 100.8
+        },
+        "本命#4": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "穴#1": {
+          "points": 4,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "hit_pop_median": null,
+      "hit_pop_dist": {
+        "1-3": 0,
+        "4-10": 0,
+        "11-30": 0,
+        "31+": 0
+      }
+    },
+    "roi_pct": 49.2,
+    "update_effect": {
+      "before": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      },
+      "after": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-11",
     "jcd": "05",
     "date_from": "20261209",
     "date_to": "20261209",
@@ -343750,7 +344316,290 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
+    "jcd": "07",
+    "date_from": "20261210",
+    "date_to": "20261210",
+    "total_races": 12,
+    "hit_bet_any": 3,
+    "criteria_stats": {
+      "is_rough": {
+        "荒れ判定なし": {
+          "races": 10,
+          "hits": 3,
+          "points": 50,
+          "payout": 2140,
+          "w1_won": 9
+        },
+        "荒れ判定あり": {
+          "races": 2,
+          "hits": 0,
+          "points": 10,
+          "payout": 0,
+          "w1_won": 2
+        }
+      },
+      "confidence": {
+        "80-89%": {
+          "races": 10,
+          "hits": 3,
+          "points": 50,
+          "payout": 2140,
+          "w1_won": 9
+        },
+        "50-59%": {
+          "races": 1,
+          "hits": 0,
+          "points": 5,
+          "payout": 0,
+          "w1_won": 1
+        },
+        "70-79%": {
+          "races": 1,
+          "hits": 0,
+          "points": 5,
+          "payout": 0,
+          "w1_won": 1
+        }
+      },
+      "sink_risk": {
+        "〜0.35": {
+          "races": 2,
+          "hits": 1,
+          "points": 10,
+          "payout": 910,
+          "w1_won": 1
+        },
+        "0.35-0.45": {
+          "races": 3,
+          "hits": 1,
+          "points": 15,
+          "payout": 740,
+          "w1_won": 3
+        },
+        "0.45-0.55": {
+          "races": 5,
+          "hits": 1,
+          "points": 25,
+          "payout": 490,
+          "w1_won": 5
+        },
+        "0.65〜": {
+          "races": 1,
+          "hits": 0,
+          "points": 5,
+          "payout": 0,
+          "w1_won": 1
+        },
+        "0.55-0.65": {
+          "races": 1,
+          "hits": 0,
+          "points": 5,
+          "payout": 0,
+          "w1_won": 1
+        }
+      },
+      "race_category": {
+        "general": {
+          "races": 9,
+          "hits": 2,
+          "points": 45,
+          "payout": 1650,
+          "w1_won": 8
+        },
+        "finalist": {
+          "races": 3,
+          "hits": 1,
+          "points": 15,
+          "payout": 490,
+          "w1_won": 3
+        }
+      }
+    },
+    "hit_nonstd": 0,
+    "nonstd_races": 6,
+    "hit_nonstd_pct": 0.0,
+    "hit_1st": 10,
+    "hit_bet1": 3,
+    "hit_bet2": 0,
+    "hit_bet3": 0,
+    "hit_honmei": 3,
+    "hit_others": 0,
+    "hit_taikou": 0,
+    "hit_oshi": 0,
+    "hit_ana": 0,
+    "hit_honmei_pct": 25.0,
+    "hit_others_pct": 0.0,
+    "hit_taikou_pct": 0.0,
+    "hit_oshi_pct": 0.0,
+    "hit_ana_pct": 0.0,
+    "avg_rank": 1.5,
+    "hit_1st_pct": 83.3,
+    "hit_bet_any_pct": 25.0,
+    "hit_bet1_pct": 25.0,
+    "monthly": {
+      "202612": {
+        "total": 12,
+        "hit_1st_pct": 83.3,
+        "hit_bet_any_pct": 25.0
+      }
+    },
+    "pattern_stats": {
+      "2差し": {
+        "triggered": 8,
+        "triggered_hit": 1,
+        "applied": 5,
+        "applied_hit": 1
+      },
+      "3カド": {
+        "triggered": 5,
+        "triggered_hit": 2,
+        "applied": 1,
+        "applied_hit": 1
+      },
+      "4カドまくり": {
+        "triggered": 8,
+        "triggered_hit": 2,
+        "applied": 3,
+        "applied_hit": 0
+      },
+      "外差し": {
+        "triggered": 0,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      }
+    },
+    "series_stats": {
+      "0走(初日)": {
+        "n": 12,
+        "honmei_hit": 3,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "1-3走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "4-6走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "7走+": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      }
+    },
+    "version_stats": {
+      "v5.30": {
+        "total": 12,
+        "hit_bet_any": 3,
+        "hit_honmei": 3,
+        "points": 60,
+        "payout": 2140,
+        "nonstd_total": 6,
+        "hit_nonstd": 0
+      }
+    },
+    "shadow_pairs": {},
+    "roi": {
+      "unit": 100,
+      "points": 60,
+      "stake": 6000,
+      "payout": 2140,
+      "roi_pct": 35.7,
+      "points_per_race": 5.0,
+      "by_tier": {
+        "本命": {
+          "points": 48,
+          "hits": 3,
+          "payout": 2140,
+          "hit_pct": 6.25,
+          "roi_pct": 44.6
+        },
+        "穴": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "by_cell": {
+        "本命#1": {
+          "points": 12,
+          "hits": 3,
+          "payout": 2140,
+          "hit_pct": 25.0,
+          "roi_pct": 178.3
+        },
+        "本命#2": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "本命#3": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "本命#4": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "穴#1": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "hit_pop_median": null,
+      "hit_pop_dist": {
+        "1-3": 0,
+        "4-10": 0,
+        "11-30": 0,
+        "31+": 0
+      }
+    },
+    "roi_pct": 35.7,
+    "update_effect": {
+      "before": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      },
+      "after": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-11",
     "jcd": "07",
     "date_from": "20261209",
     "date_to": "20261209",
@@ -344026,7 +344875,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "07",
     "date_from": "20261207",
     "date_to": "20261207",
@@ -344274,7 +345123,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "07",
     "date_from": "20261206",
     "date_to": "20261206",
@@ -344543,7 +345392,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "08",
     "date_from": "20261209",
     "date_to": "20261209",
@@ -344833,7 +345682,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "08",
     "date_from": "20261207",
     "date_to": "20261207",
@@ -345123,7 +345972,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "08",
     "date_from": "20261206",
     "date_to": "20261206",
@@ -345399,7 +346248,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "08",
     "date_from": "20261205",
     "date_to": "20261205",
@@ -345682,7 +346531,580 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
+    "jcd": "09",
+    "date_from": "20261210",
+    "date_to": "20261210",
+    "total_races": 12,
+    "hit_bet_any": 3,
+    "criteria_stats": {
+      "is_rough": {
+        "荒れ判定なし": {
+          "races": 4,
+          "hits": 1,
+          "points": 18,
+          "payout": 1280,
+          "w1_won": 4
+        },
+        "荒れ判定あり": {
+          "races": 8,
+          "hits": 2,
+          "points": 36,
+          "payout": 2140,
+          "w1_won": 4
+        }
+      },
+      "confidence": {
+        "70-79%": {
+          "races": 7,
+          "hits": 1,
+          "points": 31,
+          "payout": 1280,
+          "w1_won": 7
+        },
+        "50-59%": {
+          "races": 1,
+          "hits": 0,
+          "points": 5,
+          "payout": 0,
+          "w1_won": 0
+        },
+        "60-69%": {
+          "races": 4,
+          "hits": 2,
+          "points": 18,
+          "payout": 2140,
+          "w1_won": 1
+        }
+      },
+      "sink_risk": {
+        "〜0.35": {
+          "races": 2,
+          "hits": 0,
+          "points": 8,
+          "payout": 0,
+          "w1_won": 2
+        },
+        "0.65〜": {
+          "races": 5,
+          "hits": 2,
+          "points": 23,
+          "payout": 2140,
+          "w1_won": 1
+        },
+        "0.55-0.65": {
+          "races": 3,
+          "hits": 0,
+          "points": 13,
+          "payout": 0,
+          "w1_won": 3
+        },
+        "0.45-0.55": {
+          "races": 2,
+          "hits": 1,
+          "points": 10,
+          "payout": 1280,
+          "w1_won": 2
+        }
+      },
+      "race_category": {
+        "kikaku": {
+          "races": 2,
+          "hits": 0,
+          "points": 8,
+          "payout": 0,
+          "w1_won": 2
+        },
+        "qualifier": {
+          "races": 8,
+          "hits": 2,
+          "points": 36,
+          "payout": 2140,
+          "w1_won": 4
+        },
+        "senbatsu": {
+          "races": 2,
+          "hits": 1,
+          "points": 10,
+          "payout": 1280,
+          "w1_won": 2
+        }
+      }
+    },
+    "hit_nonstd": 1,
+    "nonstd_races": 8,
+    "hit_nonstd_pct": 12.5,
+    "hit_1st": 9,
+    "hit_bet1": 1,
+    "hit_bet2": 2,
+    "hit_bet3": 0,
+    "hit_honmei": 3,
+    "hit_others": 0,
+    "hit_taikou": 0,
+    "hit_oshi": 0,
+    "hit_ana": 0,
+    "hit_honmei_pct": 25.0,
+    "hit_others_pct": 0.0,
+    "hit_taikou_pct": 0.0,
+    "hit_oshi_pct": 0.0,
+    "hit_ana_pct": 0.0,
+    "avg_rank": 1.75,
+    "hit_1st_pct": 75.0,
+    "hit_bet_any_pct": 25.0,
+    "hit_bet1_pct": 8.3,
+    "monthly": {
+      "202612": {
+        "total": 12,
+        "hit_1st_pct": 75.0,
+        "hit_bet_any_pct": 25.0
+      }
+    },
+    "pattern_stats": {
+      "2差し": {
+        "triggered": 5,
+        "triggered_hit": 2,
+        "applied": 4,
+        "applied_hit": 1
+      },
+      "3カド": {
+        "triggered": 3,
+        "triggered_hit": 1,
+        "applied": 3,
+        "applied_hit": 1
+      },
+      "4カドまくり": {
+        "triggered": 2,
+        "triggered_hit": 1,
+        "applied": 1,
+        "applied_hit": 0
+      },
+      "外差し": {
+        "triggered": 0,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      }
+    },
+    "series_stats": {
+      "0走(初日)": {
+        "n": 12,
+        "honmei_hit": 3,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "1-3走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "4-6走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "7走+": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      }
+    },
+    "version_stats": {
+      "v5.30": {
+        "total": 12,
+        "hit_bet_any": 3,
+        "hit_honmei": 3,
+        "points": 54,
+        "payout": 3420,
+        "nonstd_total": 8,
+        "hit_nonstd": 1
+      }
+    },
+    "shadow_pairs": {},
+    "roi": {
+      "unit": 100,
+      "points": 54,
+      "stake": 5400,
+      "payout": 3420,
+      "roi_pct": 63.3,
+      "points_per_race": 4.5,
+      "by_tier": {
+        "本命": {
+          "points": 48,
+          "hits": 3,
+          "payout": 3420,
+          "hit_pct": 6.25,
+          "roi_pct": 71.2
+        },
+        "穴": {
+          "points": 6,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "by_cell": {
+        "本命#1": {
+          "points": 12,
+          "hits": 1,
+          "payout": 630,
+          "hit_pct": 8.33,
+          "roi_pct": 52.5
+        },
+        "本命#2": {
+          "points": 12,
+          "hits": 2,
+          "payout": 2790,
+          "hit_pct": 16.67,
+          "roi_pct": 232.5
+        },
+        "本命#3": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "本命#4": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "穴#1": {
+          "points": 6,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "hit_pop_median": null,
+      "hit_pop_dist": {
+        "1-3": 0,
+        "4-10": 0,
+        "11-30": 0,
+        "31+": 0
+      }
+    },
+    "roi_pct": 63.3,
+    "update_effect": {
+      "before": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      },
+      "after": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-11",
+    "jcd": "10",
+    "date_from": "20261210",
+    "date_to": "20261210",
+    "total_races": 12,
+    "hit_bet_any": 4,
+    "criteria_stats": {
+      "is_rough": {
+        "荒れ判定あり": {
+          "races": 7,
+          "hits": 1,
+          "points": 30,
+          "payout": 760,
+          "w1_won": 5
+        },
+        "荒れ判定なし": {
+          "races": 5,
+          "hits": 3,
+          "points": 22,
+          "payout": 3240,
+          "w1_won": 4
+        }
+      },
+      "confidence": {
+        "70-79%": {
+          "races": 7,
+          "hits": 3,
+          "points": 30,
+          "payout": 3240,
+          "w1_won": 6
+        },
+        "50-59%": {
+          "races": 3,
+          "hits": 0,
+          "points": 13,
+          "payout": 0,
+          "w1_won": 2
+        },
+        "60-69%": {
+          "races": 2,
+          "hits": 1,
+          "points": 9,
+          "payout": 760,
+          "w1_won": 1
+        }
+      },
+      "sink_risk": {
+        "0.55-0.65": {
+          "races": 2,
+          "hits": 0,
+          "points": 8,
+          "payout": 0,
+          "w1_won": 2
+        },
+        "0.45-0.55": {
+          "races": 2,
+          "hits": 1,
+          "points": 9,
+          "payout": 1230,
+          "w1_won": 2
+        },
+        "0.35-0.45": {
+          "races": 2,
+          "hits": 2,
+          "points": 8,
+          "payout": 2010,
+          "w1_won": 2
+        },
+        "0.65〜": {
+          "races": 5,
+          "hits": 1,
+          "points": 22,
+          "payout": 760,
+          "w1_won": 3
+        },
+        "〜0.35": {
+          "races": 1,
+          "hits": 0,
+          "points": 5,
+          "payout": 0,
+          "w1_won": 0
+        }
+      },
+      "race_category": {
+        "kikaku": {
+          "races": 4,
+          "hits": 2,
+          "points": 16,
+          "payout": 2610,
+          "w1_won": 4
+        },
+        "general": {
+          "races": 5,
+          "hits": 1,
+          "points": 22,
+          "payout": 760,
+          "w1_won": 3
+        },
+        "finalist": {
+          "races": 3,
+          "hits": 1,
+          "points": 14,
+          "payout": 630,
+          "w1_won": 2
+        }
+      }
+    },
+    "hit_nonstd": 2,
+    "nonstd_races": 9,
+    "hit_nonstd_pct": 22.2,
+    "hit_1st": 9,
+    "hit_bet1": 0,
+    "hit_bet2": 4,
+    "hit_bet3": 0,
+    "hit_honmei": 4,
+    "hit_others": 0,
+    "hit_taikou": 0,
+    "hit_oshi": 0,
+    "hit_ana": 0,
+    "hit_honmei_pct": 33.3,
+    "hit_others_pct": 0.0,
+    "hit_taikou_pct": 0.0,
+    "hit_oshi_pct": 0.0,
+    "hit_ana_pct": 0.0,
+    "avg_rank": 1.58,
+    "hit_1st_pct": 75.0,
+    "hit_bet_any_pct": 33.3,
+    "hit_bet1_pct": 0.0,
+    "monthly": {
+      "202612": {
+        "total": 12,
+        "hit_1st_pct": 75.0,
+        "hit_bet_any_pct": 33.3
+      }
+    },
+    "pattern_stats": {
+      "2差し": {
+        "triggered": 4,
+        "triggered_hit": 2,
+        "applied": 4,
+        "applied_hit": 2
+      },
+      "3カド": {
+        "triggered": 1,
+        "triggered_hit": 1,
+        "applied": 1,
+        "applied_hit": 1
+      },
+      "4カドまくり": {
+        "triggered": 1,
+        "triggered_hit": 0,
+        "applied": 1,
+        "applied_hit": 0
+      },
+      "外差し": {
+        "triggered": 0,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      }
+    },
+    "series_stats": {
+      "0走(初日)": {
+        "n": 12,
+        "honmei_hit": 4,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "1-3走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "4-6走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "7走+": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      }
+    },
+    "version_stats": {
+      "v5.30": {
+        "total": 12,
+        "hit_bet_any": 4,
+        "hit_honmei": 4,
+        "points": 52,
+        "payout": 4000,
+        "nonstd_total": 9,
+        "hit_nonstd": 2
+      }
+    },
+    "shadow_pairs": {},
+    "roi": {
+      "unit": 100,
+      "points": 52,
+      "stake": 5200,
+      "payout": 4000,
+      "roi_pct": 76.9,
+      "points_per_race": 4.33,
+      "by_tier": {
+        "本命": {
+          "points": 48,
+          "hits": 4,
+          "payout": 4000,
+          "hit_pct": 8.33,
+          "roi_pct": 83.3
+        },
+        "穴": {
+          "points": 4,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "by_cell": {
+        "本命#1": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "本命#2": {
+          "points": 12,
+          "hits": 4,
+          "payout": 4000,
+          "hit_pct": 33.33,
+          "roi_pct": 333.3
+        },
+        "本命#3": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "本命#4": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "穴#1": {
+          "points": 4,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "hit_pop_median": null,
+      "hit_pop_dist": {
+        "1-3": 0,
+        "4-10": 0,
+        "11-30": 0,
+        "31+": 0
+      }
+    },
+    "roi_pct": 76.9,
+    "update_effect": {
+      "before": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      },
+      "after": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-11",
     "jcd": "10",
     "date_from": "20261209",
     "date_to": "20261209",
@@ -345972,7 +347394,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "10",
     "date_from": "20261207",
     "date_to": "20261207",
@@ -346255,7 +347677,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "10",
     "date_from": "20261206",
     "date_to": "20261206",
@@ -346545,7 +347967,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "11",
     "date_from": "20261207",
     "date_to": "20261207",
@@ -346828,7 +348250,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "11",
     "date_from": "20261206",
     "date_to": "20261206",
@@ -347097,7 +348519,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "11",
     "date_from": "20261205",
     "date_to": "20261205",
@@ -347380,7 +348802,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "12",
     "date_from": "20261205",
     "date_to": "20261205",
@@ -347670,7 +349092,283 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
+    "jcd": "13",
+    "date_from": "20261210",
+    "date_to": "20261210",
+    "total_races": 12,
+    "hit_bet_any": 3,
+    "criteria_stats": {
+      "is_rough": {
+        "荒れ判定あり": {
+          "races": 7,
+          "hits": 2,
+          "points": 30,
+          "payout": 1660,
+          "w1_won": 2
+        },
+        "荒れ判定なし": {
+          "races": 5,
+          "hits": 1,
+          "points": 22,
+          "payout": 290,
+          "w1_won": 5
+        }
+      },
+      "confidence": {
+        "50-59%": {
+          "races": 3,
+          "hits": 0,
+          "points": 14,
+          "payout": 0,
+          "w1_won": 0
+        },
+        "60-69%": {
+          "races": 4,
+          "hits": 2,
+          "points": 16,
+          "payout": 1660,
+          "w1_won": 2
+        },
+        "70-79%": {
+          "races": 5,
+          "hits": 1,
+          "points": 22,
+          "payout": 290,
+          "w1_won": 5
+        }
+      },
+      "sink_risk": {
+        "0.65〜": {
+          "races": 6,
+          "hits": 2,
+          "points": 26,
+          "payout": 1660,
+          "w1_won": 2
+        },
+        "0.55-0.65": {
+          "races": 1,
+          "hits": 0,
+          "points": 4,
+          "payout": 0,
+          "w1_won": 0
+        },
+        "0.45-0.55": {
+          "races": 5,
+          "hits": 1,
+          "points": 22,
+          "payout": 290,
+          "w1_won": 5
+        }
+      },
+      "race_category": {
+        "kikaku": {
+          "races": 2,
+          "hits": 0,
+          "points": 8,
+          "payout": 0,
+          "w1_won": 1
+        },
+        "qualifier": {
+          "races": 8,
+          "hits": 3,
+          "points": 35,
+          "payout": 1950,
+          "w1_won": 4
+        },
+        "senbatsu": {
+          "races": 2,
+          "hits": 0,
+          "points": 9,
+          "payout": 0,
+          "w1_won": 2
+        }
+      }
+    },
+    "hit_nonstd": 1,
+    "nonstd_races": 8,
+    "hit_nonstd_pct": 12.5,
+    "hit_1st": 8,
+    "hit_bet1": 1,
+    "hit_bet2": 1,
+    "hit_bet3": 0,
+    "hit_honmei": 3,
+    "hit_others": 0,
+    "hit_taikou": 0,
+    "hit_oshi": 0,
+    "hit_ana": 0,
+    "hit_honmei_pct": 25.0,
+    "hit_others_pct": 0.0,
+    "hit_taikou_pct": 0.0,
+    "hit_oshi_pct": 0.0,
+    "hit_ana_pct": 0.0,
+    "avg_rank": 1.5,
+    "hit_1st_pct": 66.7,
+    "hit_bet_any_pct": 25.0,
+    "hit_bet1_pct": 8.3,
+    "monthly": {
+      "202612": {
+        "total": 12,
+        "hit_1st_pct": 66.7,
+        "hit_bet_any_pct": 25.0
+      }
+    },
+    "pattern_stats": {
+      "2差し": {
+        "triggered": 6,
+        "triggered_hit": 2,
+        "applied": 6,
+        "applied_hit": 2
+      },
+      "3カド": {
+        "triggered": 3,
+        "triggered_hit": 1,
+        "applied": 2,
+        "applied_hit": 0
+      },
+      "4カドまくり": {
+        "triggered": 1,
+        "triggered_hit": 0,
+        "applied": 1,
+        "applied_hit": 0
+      },
+      "外差し": {
+        "triggered": 0,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      }
+    },
+    "series_stats": {
+      "0走(初日)": {
+        "n": 12,
+        "honmei_hit": 3,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "1-3走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "4-6走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "7走+": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      }
+    },
+    "version_stats": {
+      "v5.30": {
+        "total": 12,
+        "hit_bet_any": 3,
+        "hit_honmei": 3,
+        "points": 52,
+        "payout": 1950,
+        "nonstd_total": 8,
+        "hit_nonstd": 1
+      }
+    },
+    "shadow_pairs": {},
+    "roi": {
+      "unit": 100,
+      "points": 52,
+      "stake": 5200,
+      "payout": 1950,
+      "roi_pct": 37.5,
+      "points_per_race": 4.33,
+      "by_tier": {
+        "本命": {
+          "points": 48,
+          "hits": 3,
+          "payout": 1950,
+          "hit_pct": 6.25,
+          "roi_pct": 40.6
+        },
+        "穴": {
+          "points": 4,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "by_cell": {
+        "本命#1": {
+          "points": 12,
+          "hits": 1,
+          "payout": 290,
+          "hit_pct": 8.33,
+          "roi_pct": 24.2
+        },
+        "本命#2": {
+          "points": 12,
+          "hits": 1,
+          "payout": 670,
+          "hit_pct": 8.33,
+          "roi_pct": 55.8
+        },
+        "本命#3": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "本命#4": {
+          "points": 12,
+          "hits": 1,
+          "payout": 990,
+          "hit_pct": 8.33,
+          "roi_pct": 82.5
+        },
+        "穴#1": {
+          "points": 4,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "hit_pop_median": null,
+      "hit_pop_dist": {
+        "1-3": 0,
+        "4-10": 0,
+        "11-30": 0,
+        "31+": 0
+      }
+    },
+    "roi_pct": 37.5,
+    "update_effect": {
+      "before": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      },
+      "after": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-11",
     "jcd": "13",
     "date_from": "20261209",
     "date_to": "20261209",
@@ -347946,7 +349644,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "14",
     "date_from": "20261209",
     "date_to": "20261209",
@@ -348229,7 +349927,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "14",
     "date_from": "20261207",
     "date_to": "20261207",
@@ -348512,7 +350210,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "14",
     "date_from": "20261206",
     "date_to": "20261206",
@@ -348788,7 +350486,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "15",
     "date_from": "20261209",
     "date_to": "20261209",
@@ -349078,7 +350776,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "15",
     "date_from": "20261207",
     "date_to": "20261207",
@@ -349361,7 +351059,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "15",
     "date_from": "20261206",
     "date_to": "20261206",
@@ -349651,7 +351349,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "15",
     "date_from": "20261205",
     "date_to": "20261205",
@@ -349941,7 +351639,594 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
+    "jcd": "16",
+    "date_from": "20261210",
+    "date_to": "20261210",
+    "total_races": 12,
+    "hit_bet_any": 3,
+    "criteria_stats": {
+      "is_rough": {
+        "荒れ判定あり": {
+          "races": 8,
+          "hits": 2,
+          "points": 37,
+          "payout": 4140,
+          "w1_won": 4
+        },
+        "荒れ判定なし": {
+          "races": 4,
+          "hits": 1,
+          "points": 19,
+          "payout": 510,
+          "w1_won": 3
+        }
+      },
+      "confidence": {
+        "60-69%": {
+          "races": 2,
+          "hits": 1,
+          "points": 8,
+          "payout": 3680,
+          "w1_won": 1
+        },
+        "50-59%": {
+          "races": 4,
+          "hits": 1,
+          "points": 19,
+          "payout": 460,
+          "w1_won": 1
+        },
+        "70-79%": {
+          "races": 6,
+          "hits": 1,
+          "points": 29,
+          "payout": 510,
+          "w1_won": 5
+        }
+      },
+      "sink_risk": {
+        "0.55-0.65": {
+          "races": 3,
+          "hits": 0,
+          "points": 14,
+          "payout": 0,
+          "w1_won": 2
+        },
+        "0.65〜": {
+          "races": 5,
+          "hits": 2,
+          "points": 23,
+          "payout": 4140,
+          "w1_won": 2
+        },
+        "〜0.35": {
+          "races": 2,
+          "hits": 1,
+          "points": 9,
+          "payout": 510,
+          "w1_won": 1
+        },
+        "0.45-0.55": {
+          "races": 1,
+          "hits": 0,
+          "points": 5,
+          "payout": 0,
+          "w1_won": 1
+        },
+        "0.35-0.45": {
+          "races": 1,
+          "hits": 0,
+          "points": 5,
+          "payout": 0,
+          "w1_won": 1
+        }
+      },
+      "race_category": {
+        "kikaku": {
+          "races": 4,
+          "hits": 1,
+          "points": 19,
+          "payout": 510,
+          "w1_won": 2
+        },
+        "qualifier": {
+          "races": 6,
+          "hits": 2,
+          "points": 27,
+          "payout": 4140,
+          "w1_won": 3
+        },
+        "senbatsu": {
+          "races": 2,
+          "hits": 0,
+          "points": 10,
+          "payout": 0,
+          "w1_won": 2
+        }
+      }
+    },
+    "hit_nonstd": 1,
+    "nonstd_races": 7,
+    "hit_nonstd_pct": 14.3,
+    "hit_1st": 8,
+    "hit_bet1": 1,
+    "hit_bet2": 0,
+    "hit_bet3": 1,
+    "hit_honmei": 3,
+    "hit_others": 0,
+    "hit_taikou": 0,
+    "hit_oshi": 0,
+    "hit_ana": 0,
+    "hit_honmei_pct": 25.0,
+    "hit_others_pct": 0.0,
+    "hit_taikou_pct": 0.0,
+    "hit_oshi_pct": 0.0,
+    "hit_ana_pct": 0.0,
+    "avg_rank": 1.5,
+    "hit_1st_pct": 66.7,
+    "hit_bet_any_pct": 25.0,
+    "hit_bet1_pct": 8.3,
+    "monthly": {
+      "202612": {
+        "total": 12,
+        "hit_1st_pct": 66.7,
+        "hit_bet_any_pct": 25.0
+      }
+    },
+    "pattern_stats": {
+      "2差し": {
+        "triggered": 3,
+        "triggered_hit": 1,
+        "applied": 3,
+        "applied_hit": 1
+      },
+      "3カド": {
+        "triggered": 3,
+        "triggered_hit": 1,
+        "applied": 1,
+        "applied_hit": 0
+      },
+      "4カドまくり": {
+        "triggered": 2,
+        "triggered_hit": 0,
+        "applied": 1,
+        "applied_hit": 0
+      },
+      "外差し": {
+        "triggered": 0,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      }
+    },
+    "series_stats": {
+      "0走(初日)": {
+        "n": 12,
+        "honmei_hit": 3,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "1-3走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "4-6走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "7走+": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      }
+    },
+    "version_stats": {
+      "v5.30": {
+        "total": 12,
+        "hit_bet_any": 3,
+        "hit_honmei": 3,
+        "points": 56,
+        "payout": 4650,
+        "nonstd_total": 7,
+        "hit_nonstd": 1
+      }
+    },
+    "shadow_pairs": {},
+    "roi": {
+      "unit": 100,
+      "points": 56,
+      "stake": 5600,
+      "payout": 4650,
+      "roi_pct": 83.0,
+      "points_per_race": 4.67,
+      "by_tier": {
+        "本命": {
+          "points": 48,
+          "hits": 3,
+          "payout": 4650,
+          "hit_pct": 6.25,
+          "roi_pct": 96.9
+        },
+        "穴": {
+          "points": 8,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "by_cell": {
+        "本命#1": {
+          "points": 12,
+          "hits": 1,
+          "payout": 460,
+          "hit_pct": 8.33,
+          "roi_pct": 38.3
+        },
+        "本命#2": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "本命#3": {
+          "points": 12,
+          "hits": 1,
+          "payout": 3680,
+          "hit_pct": 8.33,
+          "roi_pct": 306.7
+        },
+        "本命#4": {
+          "points": 12,
+          "hits": 1,
+          "payout": 510,
+          "hit_pct": 8.33,
+          "roi_pct": 42.5
+        },
+        "穴#1": {
+          "points": 8,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "hit_pop_median": null,
+      "hit_pop_dist": {
+        "1-3": 0,
+        "4-10": 0,
+        "11-30": 0,
+        "31+": 0
+      }
+    },
+    "roi_pct": 83.0,
+    "update_effect": {
+      "before": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      },
+      "after": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-11",
+    "jcd": "17",
+    "date_from": "20261210",
+    "date_to": "20261210",
+    "total_races": 12,
+    "hit_bet_any": 4,
+    "criteria_stats": {
+      "is_rough": {
+        "荒れ判定なし": {
+          "races": 5,
+          "hits": 2,
+          "points": 22,
+          "payout": 2060,
+          "w1_won": 4
+        },
+        "荒れ判定あり": {
+          "races": 7,
+          "hits": 2,
+          "points": 32,
+          "payout": 2110,
+          "w1_won": 6
+        }
+      },
+      "confidence": {
+        "70-79%": {
+          "races": 7,
+          "hits": 4,
+          "points": 31,
+          "payout": 4170,
+          "w1_won": 6
+        },
+        "60-69%": {
+          "races": 2,
+          "hits": 0,
+          "points": 8,
+          "payout": 0,
+          "w1_won": 2
+        },
+        "50-59%": {
+          "races": 3,
+          "hits": 0,
+          "points": 15,
+          "payout": 0,
+          "w1_won": 2
+        }
+      },
+      "sink_risk": {
+        "0.45-0.55": {
+          "races": 1,
+          "hits": 0,
+          "points": 4,
+          "payout": 0,
+          "w1_won": 0
+        },
+        "0.55-0.65": {
+          "races": 2,
+          "hits": 2,
+          "points": 9,
+          "payout": 2110,
+          "w1_won": 2
+        },
+        "0.65〜": {
+          "races": 5,
+          "hits": 0,
+          "points": 23,
+          "payout": 0,
+          "w1_won": 4
+        },
+        "0.35-0.45": {
+          "races": 1,
+          "hits": 1,
+          "points": 4,
+          "payout": 600,
+          "w1_won": 1
+        },
+        "〜0.35": {
+          "races": 3,
+          "hits": 1,
+          "points": 14,
+          "payout": 1460,
+          "w1_won": 3
+        }
+      },
+      "race_category": {
+        "kikaku": {
+          "races": 1,
+          "hits": 0,
+          "points": 4,
+          "payout": 0,
+          "w1_won": 0
+        },
+        "qualifier": {
+          "races": 8,
+          "hits": 2,
+          "points": 36,
+          "payout": 1160,
+          "w1_won": 7
+        },
+        "general": {
+          "races": 1,
+          "hits": 0,
+          "points": 5,
+          "payout": 0,
+          "w1_won": 1
+        },
+        "senbatsu": {
+          "races": 2,
+          "hits": 2,
+          "points": 9,
+          "payout": 3010,
+          "w1_won": 2
+        }
+      }
+    },
+    "hit_nonstd": 1,
+    "nonstd_races": 7,
+    "hit_nonstd_pct": 14.3,
+    "hit_1st": 9,
+    "hit_bet1": 1,
+    "hit_bet2": 1,
+    "hit_bet3": 1,
+    "hit_honmei": 4,
+    "hit_others": 0,
+    "hit_taikou": 0,
+    "hit_oshi": 0,
+    "hit_ana": 0,
+    "hit_honmei_pct": 33.3,
+    "hit_others_pct": 0.0,
+    "hit_taikou_pct": 0.0,
+    "hit_oshi_pct": 0.0,
+    "hit_ana_pct": 0.0,
+    "avg_rank": 1.25,
+    "hit_1st_pct": 75.0,
+    "hit_bet_any_pct": 33.3,
+    "hit_bet1_pct": 8.3,
+    "monthly": {
+      "202612": {
+        "total": 12,
+        "hit_1st_pct": 75.0,
+        "hit_bet_any_pct": 33.3
+      }
+    },
+    "pattern_stats": {
+      "2差し": {
+        "triggered": 7,
+        "triggered_hit": 1,
+        "applied": 6,
+        "applied_hit": 1
+      },
+      "3カド": {
+        "triggered": 4,
+        "triggered_hit": 2,
+        "applied": 2,
+        "applied_hit": 2
+      },
+      "4カドまくり": {
+        "triggered": 1,
+        "triggered_hit": 1,
+        "applied": 1,
+        "applied_hit": 1
+      },
+      "外差し": {
+        "triggered": 0,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      }
+    },
+    "series_stats": {
+      "0走(初日)": {
+        "n": 12,
+        "honmei_hit": 4,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "1-3走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "4-6走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "7走+": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      }
+    },
+    "version_stats": {
+      "v5.30": {
+        "total": 12,
+        "hit_bet_any": 4,
+        "hit_honmei": 4,
+        "points": 54,
+        "payout": 4170,
+        "nonstd_total": 7,
+        "hit_nonstd": 1
+      }
+    },
+    "shadow_pairs": {},
+    "roi": {
+      "unit": 100,
+      "points": 54,
+      "stake": 5400,
+      "payout": 4170,
+      "roi_pct": 77.2,
+      "points_per_race": 4.5,
+      "by_tier": {
+        "本命": {
+          "points": 48,
+          "hits": 4,
+          "payout": 4170,
+          "hit_pct": 8.33,
+          "roi_pct": 86.9
+        },
+        "穴": {
+          "points": 6,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "by_cell": {
+        "本命#1": {
+          "points": 12,
+          "hits": 1,
+          "payout": 1460,
+          "hit_pct": 8.33,
+          "roi_pct": 121.7
+        },
+        "本命#2": {
+          "points": 12,
+          "hits": 1,
+          "payout": 600,
+          "hit_pct": 8.33,
+          "roi_pct": 50.0
+        },
+        "本命#3": {
+          "points": 12,
+          "hits": 1,
+          "payout": 1550,
+          "hit_pct": 8.33,
+          "roi_pct": 129.2
+        },
+        "本命#4": {
+          "points": 12,
+          "hits": 1,
+          "payout": 560,
+          "hit_pct": 8.33,
+          "roi_pct": 46.7
+        },
+        "穴#1": {
+          "points": 6,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "hit_pop_median": null,
+      "hit_pop_dist": {
+        "1-3": 0,
+        "4-10": 0,
+        "11-30": 0,
+        "31+": 0
+      }
+    },
+    "roi_pct": 77.2,
+    "update_effect": {
+      "before": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      },
+      "after": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-11",
     "jcd": "17",
     "date_from": "20261207",
     "date_to": "20261207",
@@ -350231,7 +352516,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "17",
     "date_from": "20261206",
     "date_to": "20261206",
@@ -350521,7 +352806,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "17",
     "date_from": "20261205",
     "date_to": "20261205",
@@ -350818,7 +353103,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "18",
     "date_from": "20261207",
     "date_to": "20261207",
@@ -351073,7 +353358,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "18",
     "date_from": "20261206",
     "date_to": "20261206",
@@ -351321,7 +353606,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "18",
     "date_from": "20261205",
     "date_to": "20261205",
@@ -351562,7 +353847,304 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
+    "jcd": "19",
+    "date_from": "20261210",
+    "date_to": "20261210",
+    "total_races": 12,
+    "hit_bet_any": 6,
+    "criteria_stats": {
+      "is_rough": {
+        "荒れ判定あり": {
+          "races": 6,
+          "hits": 2,
+          "points": 28,
+          "payout": 5240,
+          "w1_won": 3
+        },
+        "荒れ判定なし": {
+          "races": 6,
+          "hits": 4,
+          "points": 26,
+          "payout": 3390,
+          "w1_won": 5
+        }
+      },
+      "confidence": {
+        "60-69%": {
+          "races": 3,
+          "hits": 1,
+          "points": 14,
+          "payout": 1020,
+          "w1_won": 1
+        },
+        "50-59%": {
+          "races": 2,
+          "hits": 1,
+          "points": 10,
+          "payout": 4220,
+          "w1_won": 1
+        },
+        "70-79%": {
+          "races": 6,
+          "hits": 4,
+          "points": 25,
+          "payout": 3390,
+          "w1_won": 6
+        },
+        "80-89%": {
+          "races": 1,
+          "hits": 0,
+          "points": 5,
+          "payout": 0,
+          "w1_won": 0
+        }
+      },
+      "sink_risk": {
+        "0.65〜": {
+          "races": 5,
+          "hits": 2,
+          "points": 24,
+          "payout": 5240,
+          "w1_won": 2
+        },
+        "0.45-0.55": {
+          "races": 4,
+          "hits": 3,
+          "points": 17,
+          "payout": 2760,
+          "w1_won": 4
+        },
+        "0.55-0.65": {
+          "races": 1,
+          "hits": 0,
+          "points": 4,
+          "payout": 0,
+          "w1_won": 1
+        },
+        "〜0.35": {
+          "races": 2,
+          "hits": 1,
+          "points": 9,
+          "payout": 630,
+          "w1_won": 1
+        }
+      },
+      "race_category": {
+        "qualifier": {
+          "races": 8,
+          "hits": 5,
+          "points": 35,
+          "payout": 7590,
+          "w1_won": 6
+        },
+        "kikaku": {
+          "races": 1,
+          "hits": 1,
+          "points": 4,
+          "payout": 1040,
+          "w1_won": 1
+        },
+        "general": {
+          "races": 1,
+          "hits": 0,
+          "points": 5,
+          "payout": 0,
+          "w1_won": 0
+        },
+        "senbatsu": {
+          "races": 2,
+          "hits": 0,
+          "points": 10,
+          "payout": 0,
+          "w1_won": 1
+        }
+      }
+    },
+    "hit_nonstd": 2,
+    "nonstd_races": 7,
+    "hit_nonstd_pct": 28.6,
+    "hit_1st": 8,
+    "hit_bet1": 1,
+    "hit_bet2": 2,
+    "hit_bet3": 3,
+    "hit_honmei": 6,
+    "hit_others": 0,
+    "hit_taikou": 0,
+    "hit_oshi": 0,
+    "hit_ana": 0,
+    "hit_honmei_pct": 50.0,
+    "hit_others_pct": 0.0,
+    "hit_taikou_pct": 0.0,
+    "hit_oshi_pct": 0.0,
+    "hit_ana_pct": 0.0,
+    "avg_rank": 1.58,
+    "hit_1st_pct": 66.7,
+    "hit_bet_any_pct": 50.0,
+    "hit_bet1_pct": 8.3,
+    "monthly": {
+      "202612": {
+        "total": 12,
+        "hit_1st_pct": 66.7,
+        "hit_bet_any_pct": 50.0
+      }
+    },
+    "pattern_stats": {
+      "2差し": {
+        "triggered": 7,
+        "triggered_hit": 3,
+        "applied": 6,
+        "applied_hit": 3
+      },
+      "3カド": {
+        "triggered": 4,
+        "triggered_hit": 1,
+        "applied": 2,
+        "applied_hit": 1
+      },
+      "4カドまくり": {
+        "triggered": 2,
+        "triggered_hit": 1,
+        "applied": 1,
+        "applied_hit": 1
+      },
+      "外差し": {
+        "triggered": 0,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      }
+    },
+    "series_stats": {
+      "0走(初日)": {
+        "n": 12,
+        "honmei_hit": 6,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "1-3走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "4-6走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "7走+": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      }
+    },
+    "version_stats": {
+      "v5.30": {
+        "total": 12,
+        "hit_bet_any": 6,
+        "hit_honmei": 6,
+        "points": 54,
+        "payout": 8630,
+        "nonstd_total": 7,
+        "hit_nonstd": 2
+      }
+    },
+    "shadow_pairs": {},
+    "roi": {
+      "unit": 100,
+      "points": 54,
+      "stake": 5400,
+      "payout": 8630,
+      "roi_pct": 159.8,
+      "points_per_race": 4.5,
+      "by_tier": {
+        "本命": {
+          "points": 48,
+          "hits": 6,
+          "payout": 8630,
+          "hit_pct": 12.5,
+          "roi_pct": 179.8
+        },
+        "穴": {
+          "points": 6,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "by_cell": {
+        "本命#1": {
+          "points": 12,
+          "hits": 1,
+          "payout": 4220,
+          "hit_pct": 8.33,
+          "roi_pct": 351.7
+        },
+        "本命#2": {
+          "points": 12,
+          "hits": 2,
+          "payout": 1720,
+          "hit_pct": 16.67,
+          "roi_pct": 143.3
+        },
+        "本命#3": {
+          "points": 12,
+          "hits": 3,
+          "payout": 2690,
+          "hit_pct": 25.0,
+          "roi_pct": 224.2
+        },
+        "本命#4": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "穴#1": {
+          "points": 6,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "hit_pop_median": null,
+      "hit_pop_dist": {
+        "1-3": 0,
+        "4-10": 0,
+        "11-30": 0,
+        "31+": 0
+      }
+    },
+    "roi_pct": 159.8,
+    "update_effect": {
+      "before": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      },
+      "after": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-11",
     "jcd": "19",
     "date_from": "20261209",
     "date_to": "20261209",
@@ -351859,7 +354441,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "19",
     "date_from": "20261205",
     "date_to": "20261205",
@@ -352142,7 +354724,297 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
+    "jcd": "20",
+    "date_from": "20261210",
+    "date_to": "20261210",
+    "total_races": 12,
+    "hit_bet_any": 4,
+    "criteria_stats": {
+      "is_rough": {
+        "荒れ判定あり": {
+          "races": 7,
+          "hits": 2,
+          "points": 32,
+          "payout": 4890,
+          "w1_won": 3
+        },
+        "荒れ判定なし": {
+          "races": 5,
+          "hits": 2,
+          "points": 22,
+          "payout": 3140,
+          "w1_won": 3
+        }
+      },
+      "confidence": {
+        "60-69%": {
+          "races": 3,
+          "hits": 1,
+          "points": 15,
+          "payout": 710,
+          "w1_won": 2
+        },
+        "50-59%": {
+          "races": 2,
+          "hits": 1,
+          "points": 9,
+          "payout": 4180,
+          "w1_won": 0
+        },
+        "70-79%": {
+          "races": 7,
+          "hits": 2,
+          "points": 30,
+          "payout": 3140,
+          "w1_won": 4
+        }
+      },
+      "sink_risk": {
+        "0.65〜": {
+          "races": 5,
+          "hits": 2,
+          "points": 24,
+          "payout": 4890,
+          "w1_won": 2
+        },
+        "0.55-0.65": {
+          "races": 2,
+          "hits": 0,
+          "points": 8,
+          "payout": 0,
+          "w1_won": 1
+        },
+        "0.45-0.55": {
+          "races": 3,
+          "hits": 1,
+          "points": 14,
+          "payout": 2410,
+          "w1_won": 2
+        },
+        "〜0.35": {
+          "races": 2,
+          "hits": 1,
+          "points": 8,
+          "payout": 730,
+          "w1_won": 1
+        }
+      },
+      "race_category": {
+        "qualifier": {
+          "races": 8,
+          "hits": 3,
+          "points": 36,
+          "payout": 5620,
+          "w1_won": 4
+        },
+        "fixed_entry": {
+          "races": 1,
+          "hits": 0,
+          "points": 4,
+          "payout": 0,
+          "w1_won": 0
+        },
+        "kikaku": {
+          "races": 1,
+          "hits": 0,
+          "points": 5,
+          "payout": 0,
+          "w1_won": 1
+        },
+        "senbatsu": {
+          "races": 2,
+          "hits": 1,
+          "points": 9,
+          "payout": 2410,
+          "w1_won": 1
+        }
+      }
+    },
+    "hit_nonstd": 2,
+    "nonstd_races": 9,
+    "hit_nonstd_pct": 22.2,
+    "hit_1st": 7,
+    "hit_bet1": 1,
+    "hit_bet2": 0,
+    "hit_bet3": 2,
+    "hit_honmei": 4,
+    "hit_others": 0,
+    "hit_taikou": 0,
+    "hit_oshi": 0,
+    "hit_ana": 0,
+    "hit_honmei_pct": 33.3,
+    "hit_others_pct": 0.0,
+    "hit_taikou_pct": 0.0,
+    "hit_oshi_pct": 0.0,
+    "hit_ana_pct": 0.0,
+    "avg_rank": 1.92,
+    "hit_1st_pct": 58.3,
+    "hit_bet_any_pct": 33.3,
+    "hit_bet1_pct": 8.3,
+    "monthly": {
+      "202612": {
+        "total": 12,
+        "hit_1st_pct": 58.3,
+        "hit_bet_any_pct": 33.3
+      }
+    },
+    "pattern_stats": {
+      "2差し": {
+        "triggered": 6,
+        "triggered_hit": 2,
+        "applied": 6,
+        "applied_hit": 2
+      },
+      "3カド": {
+        "triggered": 4,
+        "triggered_hit": 2,
+        "applied": 1,
+        "applied_hit": 0
+      },
+      "4カドまくり": {
+        "triggered": 2,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      },
+      "外差し": {
+        "triggered": 0,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      }
+    },
+    "series_stats": {
+      "0走(初日)": {
+        "n": 12,
+        "honmei_hit": 4,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "1-3走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "4-6走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "7走+": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      }
+    },
+    "version_stats": {
+      "v5.30": {
+        "total": 12,
+        "hit_bet_any": 4,
+        "hit_honmei": 4,
+        "points": 54,
+        "payout": 8030,
+        "nonstd_total": 9,
+        "hit_nonstd": 2
+      }
+    },
+    "shadow_pairs": {},
+    "roi": {
+      "unit": 100,
+      "points": 54,
+      "stake": 5400,
+      "payout": 8030,
+      "roi_pct": 148.7,
+      "points_per_race": 4.5,
+      "by_tier": {
+        "本命": {
+          "points": 48,
+          "hits": 4,
+          "payout": 8030,
+          "hit_pct": 8.33,
+          "roi_pct": 167.3
+        },
+        "穴": {
+          "points": 6,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "by_cell": {
+        "本命#1": {
+          "points": 12,
+          "hits": 1,
+          "payout": 730,
+          "hit_pct": 8.33,
+          "roi_pct": 60.8
+        },
+        "本命#2": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "本命#3": {
+          "points": 12,
+          "hits": 2,
+          "payout": 3120,
+          "hit_pct": 16.67,
+          "roi_pct": 260.0
+        },
+        "本命#4": {
+          "points": 12,
+          "hits": 1,
+          "payout": 4180,
+          "hit_pct": 8.33,
+          "roi_pct": 348.3
+        },
+        "穴#1": {
+          "points": 6,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "hit_pop_median": null,
+      "hit_pop_dist": {
+        "1-3": 0,
+        "4-10": 0,
+        "11-30": 0,
+        "31+": 0
+      }
+    },
+    "roi_pct": 148.7,
+    "update_effect": {
+      "before": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      },
+      "after": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-11",
     "jcd": "20",
     "date_from": "20261205",
     "date_to": "20261205",
@@ -352439,7 +355311,290 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
+    "jcd": "21",
+    "date_from": "20261210",
+    "date_to": "20261210",
+    "total_races": 12,
+    "hit_bet_any": 7,
+    "criteria_stats": {
+      "is_rough": {
+        "荒れ判定なし": {
+          "races": 9,
+          "hits": 4,
+          "points": 42,
+          "payout": 5620,
+          "w1_won": 7
+        },
+        "荒れ判定あり": {
+          "races": 3,
+          "hits": 3,
+          "points": 13,
+          "payout": 2560,
+          "w1_won": 3
+        }
+      },
+      "confidence": {
+        "70-79%": {
+          "races": 10,
+          "hits": 5,
+          "points": 46,
+          "payout": 6300,
+          "w1_won": 8
+        },
+        "60-69%": {
+          "races": 1,
+          "hits": 1,
+          "points": 5,
+          "payout": 750,
+          "w1_won": 1
+        },
+        "50-59%": {
+          "races": 1,
+          "hits": 1,
+          "points": 4,
+          "payout": 1130,
+          "w1_won": 1
+        }
+      },
+      "sink_risk": {
+        "0.45-0.55": {
+          "races": 6,
+          "hits": 3,
+          "points": 28,
+          "payout": 5070,
+          "w1_won": 5
+        },
+        "0.55-0.65": {
+          "races": 1,
+          "hits": 1,
+          "points": 4,
+          "payout": 680,
+          "w1_won": 1
+        },
+        "0.65〜": {
+          "races": 2,
+          "hits": 2,
+          "points": 9,
+          "payout": 1880,
+          "w1_won": 2
+        },
+        "〜0.35": {
+          "races": 3,
+          "hits": 1,
+          "points": 14,
+          "payout": 550,
+          "w1_won": 2
+        }
+      },
+      "race_category": {
+        "kikaku": {
+          "races": 5,
+          "hits": 2,
+          "points": 22,
+          "payout": 1300,
+          "w1_won": 4
+        },
+        "qualifier": {
+          "races": 5,
+          "hits": 4,
+          "points": 23,
+          "payout": 5790,
+          "w1_won": 4
+        },
+        "senbatsu": {
+          "races": 2,
+          "hits": 1,
+          "points": 10,
+          "payout": 1090,
+          "w1_won": 2
+        }
+      }
+    },
+    "hit_nonstd": 2,
+    "nonstd_races": 6,
+    "hit_nonstd_pct": 33.3,
+    "hit_1st": 10,
+    "hit_bet1": 4,
+    "hit_bet2": 1,
+    "hit_bet3": 1,
+    "hit_honmei": 7,
+    "hit_others": 0,
+    "hit_taikou": 0,
+    "hit_oshi": 0,
+    "hit_ana": 0,
+    "hit_honmei_pct": 58.3,
+    "hit_others_pct": 0.0,
+    "hit_taikou_pct": 0.0,
+    "hit_oshi_pct": 0.0,
+    "hit_ana_pct": 0.0,
+    "avg_rank": 1.17,
+    "hit_1st_pct": 83.3,
+    "hit_bet_any_pct": 58.3,
+    "hit_bet1_pct": 33.3,
+    "monthly": {
+      "202612": {
+        "total": 12,
+        "hit_1st_pct": 83.3,
+        "hit_bet_any_pct": 58.3
+      }
+    },
+    "pattern_stats": {
+      "2差し": {
+        "triggered": 4,
+        "triggered_hit": 4,
+        "applied": 4,
+        "applied_hit": 4
+      },
+      "3カド": {
+        "triggered": 1,
+        "triggered_hit": 1,
+        "applied": 1,
+        "applied_hit": 1
+      },
+      "4カドまくり": {
+        "triggered": 1,
+        "triggered_hit": 1,
+        "applied": 0,
+        "applied_hit": 0
+      },
+      "外差し": {
+        "triggered": 0,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      }
+    },
+    "series_stats": {
+      "0走(初日)": {
+        "n": 12,
+        "honmei_hit": 7,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "1-3走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "4-6走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "7走+": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      }
+    },
+    "version_stats": {
+      "v5.30": {
+        "total": 12,
+        "hit_bet_any": 7,
+        "hit_honmei": 7,
+        "points": 55,
+        "payout": 8180,
+        "nonstd_total": 6,
+        "hit_nonstd": 2
+      }
+    },
+    "shadow_pairs": {},
+    "roi": {
+      "unit": 100,
+      "points": 55,
+      "stake": 5500,
+      "payout": 8180,
+      "roi_pct": 148.7,
+      "points_per_race": 4.58,
+      "by_tier": {
+        "本命": {
+          "points": 48,
+          "hits": 7,
+          "payout": 8180,
+          "hit_pct": 14.58,
+          "roi_pct": 170.4
+        },
+        "穴": {
+          "points": 7,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "by_cell": {
+        "本命#1": {
+          "points": 12,
+          "hits": 4,
+          "payout": 6330,
+          "hit_pct": 33.33,
+          "roi_pct": 527.5
+        },
+        "本命#2": {
+          "points": 12,
+          "hits": 1,
+          "payout": 620,
+          "hit_pct": 8.33,
+          "roi_pct": 51.7
+        },
+        "本命#3": {
+          "points": 12,
+          "hits": 1,
+          "payout": 550,
+          "hit_pct": 8.33,
+          "roi_pct": 45.8
+        },
+        "本命#4": {
+          "points": 12,
+          "hits": 1,
+          "payout": 680,
+          "hit_pct": 8.33,
+          "roi_pct": 56.7
+        },
+        "穴#1": {
+          "points": 7,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "hit_pop_median": null,
+      "hit_pop_dist": {
+        "1-3": 0,
+        "4-10": 0,
+        "11-30": 0,
+        "31+": 0
+      }
+    },
+    "roi_pct": 148.7,
+    "update_effect": {
+      "before": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      },
+      "after": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-11",
     "jcd": "21",
     "date_from": "20261205",
     "date_to": "20261205",
@@ -352722,7 +355877,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "22",
     "date_from": "20261209",
     "date_to": "20261209",
@@ -353005,7 +356160,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "22",
     "date_from": "20261207",
     "date_to": "20261207",
@@ -353288,7 +356443,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "22",
     "date_from": "20261206",
     "date_to": "20261206",
@@ -353571,7 +356726,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "22",
     "date_from": "20261205",
     "date_to": "20261205",
@@ -353847,7 +357002,297 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
+    "jcd": "23",
+    "date_from": "20261210",
+    "date_to": "20261210",
+    "total_races": 12,
+    "hit_bet_any": 2,
+    "criteria_stats": {
+      "is_rough": {
+        "荒れ判定あり": {
+          "races": 8,
+          "hits": 1,
+          "points": 40,
+          "payout": 1920,
+          "w1_won": 2
+        },
+        "荒れ判定なし": {
+          "races": 4,
+          "hits": 1,
+          "points": 19,
+          "payout": 840,
+          "w1_won": 4
+        }
+      },
+      "confidence": {
+        "70-79%": {
+          "races": 5,
+          "hits": 1,
+          "points": 25,
+          "payout": 1920,
+          "w1_won": 1
+        },
+        "80-89%": {
+          "races": 4,
+          "hits": 1,
+          "points": 19,
+          "payout": 840,
+          "w1_won": 4
+        },
+        "50-59%": {
+          "races": 3,
+          "hits": 0,
+          "points": 15,
+          "payout": 0,
+          "w1_won": 1
+        }
+      },
+      "sink_risk": {
+        "0.55-0.65": {
+          "races": 3,
+          "hits": 1,
+          "points": 15,
+          "payout": 1920,
+          "w1_won": 1
+        },
+        "0.35-0.45": {
+          "races": 1,
+          "hits": 0,
+          "points": 5,
+          "payout": 0,
+          "w1_won": 1
+        },
+        "〜0.35": {
+          "races": 3,
+          "hits": 1,
+          "points": 14,
+          "payout": 840,
+          "w1_won": 3
+        },
+        "0.65〜": {
+          "races": 5,
+          "hits": 0,
+          "points": 25,
+          "payout": 0,
+          "w1_won": 1
+        }
+      },
+      "race_category": {
+        "kikaku": {
+          "races": 5,
+          "hits": 0,
+          "points": 24,
+          "payout": 0,
+          "w1_won": 2
+        },
+        "general": {
+          "races": 1,
+          "hits": 1,
+          "points": 5,
+          "payout": 840,
+          "w1_won": 1
+        },
+        "qualifier": {
+          "races": 4,
+          "hits": 0,
+          "points": 20,
+          "payout": 0,
+          "w1_won": 2
+        },
+        "senbatsu": {
+          "races": 2,
+          "hits": 1,
+          "points": 10,
+          "payout": 1920,
+          "w1_won": 1
+        }
+      }
+    },
+    "hit_nonstd": 0,
+    "nonstd_races": 8,
+    "hit_nonstd_pct": 0.0,
+    "hit_1st": 7,
+    "hit_bet1": 2,
+    "hit_bet2": 0,
+    "hit_bet3": 0,
+    "hit_honmei": 2,
+    "hit_others": 0,
+    "hit_taikou": 0,
+    "hit_oshi": 0,
+    "hit_ana": 0,
+    "hit_honmei_pct": 16.7,
+    "hit_others_pct": 0.0,
+    "hit_taikou_pct": 0.0,
+    "hit_oshi_pct": 0.0,
+    "hit_ana_pct": 0.0,
+    "avg_rank": 1.83,
+    "hit_1st_pct": 58.3,
+    "hit_bet_any_pct": 16.7,
+    "hit_bet1_pct": 16.7,
+    "monthly": {
+      "202612": {
+        "total": 12,
+        "hit_1st_pct": 58.3,
+        "hit_bet_any_pct": 16.7
+      }
+    },
+    "pattern_stats": {
+      "2差し": {
+        "triggered": 7,
+        "triggered_hit": 1,
+        "applied": 7,
+        "applied_hit": 1
+      },
+      "3カド": {
+        "triggered": 6,
+        "triggered_hit": 1,
+        "applied": 0,
+        "applied_hit": 0
+      },
+      "4カドまくり": {
+        "triggered": 0,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      },
+      "外差し": {
+        "triggered": 0,
+        "triggered_hit": 0,
+        "applied": 0,
+        "applied_hit": 0
+      }
+    },
+    "series_stats": {
+      "0走(初日)": {
+        "n": 12,
+        "honmei_hit": 2,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "1-3走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "4-6走": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      },
+      "7走+": {
+        "n": 0,
+        "honmei_hit": 0,
+        "top2_rt_sum": 0.0,
+        "avg_rk_sum": 0.0
+      }
+    },
+    "version_stats": {
+      "v5.30": {
+        "total": 12,
+        "hit_bet_any": 2,
+        "hit_honmei": 2,
+        "points": 59,
+        "payout": 2760,
+        "nonstd_total": 8,
+        "hit_nonstd": 0
+      }
+    },
+    "shadow_pairs": {},
+    "roi": {
+      "unit": 100,
+      "points": 59,
+      "stake": 5900,
+      "payout": 2760,
+      "roi_pct": 46.8,
+      "points_per_race": 4.92,
+      "by_tier": {
+        "本命": {
+          "points": 48,
+          "hits": 2,
+          "payout": 2760,
+          "hit_pct": 4.17,
+          "roi_pct": 57.5
+        },
+        "穴": {
+          "points": 11,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "by_cell": {
+        "本命#1": {
+          "points": 12,
+          "hits": 2,
+          "payout": 2760,
+          "hit_pct": 16.67,
+          "roi_pct": 230.0
+        },
+        "本命#2": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "本命#3": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "本命#4": {
+          "points": 12,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        },
+        "穴#1": {
+          "points": 11,
+          "hits": 0,
+          "payout": 0,
+          "hit_pct": 0.0,
+          "roi_pct": 0.0
+        }
+      },
+      "hit_pop_median": null,
+      "hit_pop_dist": {
+        "1-3": 0,
+        "4-10": 0,
+        "11-30": 0,
+        "31+": 0
+      }
+    },
+    "roi_pct": 46.8,
+    "update_effect": {
+      "before": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      },
+      "after": {
+        "races": 0,
+        "points": 0,
+        "hits": 0,
+        "payout": 0,
+        "hit_pct": 0.0,
+        "roi_pct": 0.0,
+        "points_per_race": 0.0
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-11",
     "jcd": "23",
     "date_from": "20261206",
     "date_to": "20261206",
@@ -354137,7 +357582,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "23",
     "date_from": "20261205",
     "date_to": "20261205",
@@ -354413,7 +357858,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "24",
     "date_from": "20261207",
     "date_to": "20261207",
@@ -354689,7 +358134,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "24",
     "date_from": "20261206",
     "date_to": "20261206",
@@ -354958,7 +358403,7 @@
     }
   },
   {
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "jcd": "24",
     "date_from": "20261205",
     "date_to": "20261205",
