@@ -23,26 +23,26 @@
       "top3_pct": 59.3
     },
     "3": {
-      "races": 64,
-      "1st_pct": 17.2,
-      "2nd_pct": 28.1,
-      "3rd_pct": 18.8,
-      "4th_pct": 20.3,
-      "5th_pct": 10.9,
-      "6th_pct": 4.7,
-      "top2_pct": 45.3,
-      "top3_pct": 64.1
+      "races": 65,
+      "1st_pct": 16.9,
+      "2nd_pct": 27.7,
+      "3rd_pct": 18.5,
+      "4th_pct": 20.0,
+      "5th_pct": 10.8,
+      "6th_pct": 6.2,
+      "top2_pct": 44.6,
+      "top3_pct": 63.1
     },
     "4": {
-      "races": 59,
-      "1st_pct": 11.9,
-      "2nd_pct": 15.3,
-      "3rd_pct": 23.7,
-      "4th_pct": 22.0,
-      "5th_pct": 16.9,
-      "6th_pct": 10.2,
-      "top2_pct": 27.1,
-      "top3_pct": 50.8
+      "races": 60,
+      "1st_pct": 11.7,
+      "2nd_pct": 15.0,
+      "3rd_pct": 23.3,
+      "4th_pct": 21.7,
+      "5th_pct": 16.7,
+      "6th_pct": 11.7,
+      "top2_pct": 26.7,
+      "top3_pct": 50.0
     },
     "5": {
       "races": 57,
@@ -67,10 +67,10 @@
       "top3_pct": 35.5
     }
   },
-  "hist_global_win_rate": 16.62,
+  "hist_global_win_rate": 16.53,
   "hist_avg_st": {
     "avg_st": 0.148,
-    "st_count": 360,
+    "st_count": 362,
     "course_st": {
       "1": 0.148,
       "2": 0.142,
@@ -84,7 +84,7 @@
   "reg_no": "4520",
   "hist_exhibition": {
     "overall_avg": 6.77,
-    "count": 361,
+    "count": 363,
     "by_venue": {
       "06": {
         "avg": 6.72,
@@ -163,13 +163,13 @@
         "count": 3
       },
       "22": {
-        "avg": 6.84,
-        "count": 3
+        "avg": 6.82,
+        "count": 5
       }
     },
-    "recent_avg": 6.79,
+    "recent_avg": 6.78,
     "recent_count": 20,
-    "recent_deviation": 0.005
+    "recent_deviation": 0.007
   },
   "hist_local_waku_stats": {
     "1": {
@@ -183,14 +183,25 @@
       "top2_pct": 0.0,
       "top3_pct": 0.0
     },
-    "4": {
+    "3": {
       "races": 1,
       "1st_pct": 0.0,
       "2nd_pct": 0.0,
       "3rd_pct": 0.0,
       "4th_pct": 0.0,
-      "5th_pct": 100.0,
-      "6th_pct": 0.0,
+      "5th_pct": 0.0,
+      "6th_pct": 100.0,
+      "top2_pct": 0.0,
+      "top3_pct": 0.0
+    },
+    "4": {
+      "races": 2,
+      "1st_pct": 0.0,
+      "2nd_pct": 0.0,
+      "3rd_pct": 0.0,
+      "4th_pct": 0.0,
+      "5th_pct": 50.0,
+      "6th_pct": 50.0,
       "top2_pct": 0.0,
       "top3_pct": 0.0
     },
