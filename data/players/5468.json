@@ -1,5 +1,16 @@
 {
   "hist_global_waku_stats": {
+    "4": {
+      "races": 1,
+      "1st_pct": 0.0,
+      "2nd_pct": 0.0,
+      "3rd_pct": 0.0,
+      "4th_pct": 100.0,
+      "5th_pct": 0.0,
+      "6th_pct": 0.0,
+      "top2_pct": 0.0,
+      "top3_pct": 0.0
+    },
     "5": {
       "races": 28,
       "1st_pct": 0.0,
@@ -12,29 +23,29 @@
       "top3_pct": 0.0
     },
     "6": {
-      "races": 57,
+      "races": 58,
       "1st_pct": 0.0,
       "2nd_pct": 0.0,
-      "3rd_pct": 1.8,
-      "4th_pct": 3.5,
-      "5th_pct": 19.3,
-      "6th_pct": 75.4,
+      "3rd_pct": 1.7,
+      "4th_pct": 3.4,
+      "5th_pct": 19.0,
+      "6th_pct": 75.9,
       "top2_pct": 0.0,
-      "top3_pct": 1.8
+      "top3_pct": 1.7
     }
   },
   "hist_global_win_rate": 0.0,
   "hist_avg_st": {
-    "avg_st": 0.191,
-    "st_count": 87,
+    "avg_st": 0.189,
+    "st_count": 89,
     "course_st": {
-      "5": 0.2,
-      "6": 0.191
+      "5": 0.17,
+      "6": 0.19
     }
   },
   "hist_exhibition": {
     "overall_avg": 6.85,
-    "count": 87,
+    "count": 89,
     "by_venue": {
       "21": {
         "avg": 6.8,
@@ -45,8 +56,8 @@
         "count": 11
       },
       "22": {
-        "avg": 6.89,
-        "count": 29
+        "avg": 6.88,
+        "count": 31
       },
       "18": {
         "avg": 6.94,
@@ -67,9 +78,20 @@
     },
     "recent_avg": 6.83,
     "recent_count": 20,
-    "recent_deviation": -0.016
+    "recent_deviation": -0.019
   },
   "hist_local_waku_stats": {
+    "4": {
+      "races": 1,
+      "1st_pct": 0.0,
+      "2nd_pct": 0.0,
+      "3rd_pct": 0.0,
+      "4th_pct": 100.0,
+      "5th_pct": 0.0,
+      "6th_pct": 0.0,
+      "top2_pct": 0.0,
+      "top3_pct": 0.0
+    },
     "5": {
       "races": 10,
       "1st_pct": 0.0,
@@ -82,13 +104,13 @@
       "top3_pct": 0.0
     },
     "6": {
-      "races": 18,
+      "races": 19,
       "1st_pct": 0.0,
       "2nd_pct": 0.0,
       "3rd_pct": 0.0,
-      "4th_pct": 11.1,
-      "5th_pct": 16.7,
-      "6th_pct": 72.2,
+      "4th_pct": 10.5,
+      "5th_pct": 15.8,
+      "6th_pct": 73.7,
       "top2_pct": 0.0,
       "top3_pct": 0.0
     }
