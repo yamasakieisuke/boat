@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T04:09:01",
- "date_from": "20261213",
- "date_to": "20261220",
- "races": 1008,
+ "generated_at": "2026-12-21T04:19:52",
+ "date_from": "20261214",
+ "date_to": "20261221",
+ "races": 972,
  "score_components": {
   "_entry_course_note": {
    "min": 1.0,
@@ -11,53 +11,53 @@
   },
   "boat_2rate": {
    "min": 0.0,
-   "max": 0.01455,
-   "stdev": 0.002402
+   "max": 0.02,
+   "stdev": 0.002322
   },
   "comment_score": {
-   "min": 0.006,
+   "min": 0.0033,
    "max": 0.03,
-   "stdev": 0.001441
+   "stdev": 0.001559
   },
   "course_advantage": {
    "min": 0.01246,
-   "max": 0.28274,
-   "stdev": 0.056233
+   "max": 0.28585,
+   "stdev": 0.055834
   },
   "exhibition_score": {
    "min": 0.0,
    "max": 0.06,
-   "stdev": 0.009699
+   "stdev": 0.009695
   },
   "female_factor": {
    "min": 0.004,
    "max": 0.01,
-   "stdev": 0.000442
+   "stdev": 0.00045
   },
   "global_win_rate": {
    "min": 0.00132,
-   "max": 0.0444,
-   "stdev": 0.009199
+   "max": 0.04418,
+   "stdev": 0.00926
   },
   "grade_bonus": {
    "min": 0.0125,
    "max": 0.05,
-   "stdev": 0.011513
+   "stdev": 0.011706
   },
   "hist_waku_score": {
    "min": 0.0,
    "max": 0.09,
-   "stdev": 0.034468
+   "stdev": 0.034479
   },
   "local_win_rate": {
    "min": 0.0,
    "max": 0.07493,
-   "stdev": 0.009397
+   "stdev": 0.009416
   },
   "motor_2rate": {
    "min": 0.00844,
-   "max": 0.05596,
-   "stdev": 0.005552
+   "max": 0.0458,
+   "stdev": 0.005344
   },
   "series_score": {
    "min": 0.01,
@@ -67,26 +67,26 @@
   "st_score": {
    "min": 0.0,
    "max": 0.142,
-   "stdev": 0.02212
+   "stdev": 0.021913
   },
   "wall_score": {
    "min": -0.06,
    "max": 0.06,
-   "stdev": 0.032735
+   "stdev": 0.033392
   }
  },
  "input_rates": {
-  "comments": 0.1667,
+  "comments": 0.1852,
   "engine_report": 0.0,
-  "exhibition": 0.127,
+  "exhibition": 0.1317,
   "motor_stats": 1.0,
   "odds": 0.0,
   "pitreport": 0.0,
   "player_review": 0.0,
   "player_stats": 1.0,
-  "tide": 0.8571,
-  "weather": 0.1657,
-  "weather_file": 0.4881
+  "tide": 0.8519,
+  "weather": 0.1718,
+  "weather_file": 0.5062
  },
  "problems": [
   "スコア項目 series_score が定数（値 0.01）",
@@ -94,7 +94,6 @@
   "入力 pitreport の取得率が 0%（期待 20%以上）",
   "入力 exhibition の取得率が 13%（期待 50%以上）",
   "入力 weather の取得率が 17%（期待 50%以上）",
-  "入力 weather_file の取得率が 49%（期待 50%以上）",
-  "風速が非ゼロのレースが 14% しかない（公式のHTML構造が変わった疑い）"
+  "風速が非ゼロのレースが 15% しかない（公式のHTML構造が変わった疑い）"
  ]
 }
