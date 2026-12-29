@@ -1,58 +1,58 @@
 {
- "generated_at": "2026-12-29T09:13:18",
- "date_from": "20261222",
- "date_to": "20261229",
- "races": 1008,
+ "generated_at": "2026-12-30T06:53:08",
+ "date_from": "20261223",
+ "date_to": "20261230",
+ "races": 1080,
  "score_components": {
   "boat_2rate": {
    "min": 0.0,
    "max": 0.02,
-   "stdev": 0.002221
+   "stdev": 0.002097
   },
   "comment_score": {
    "min": 0.0042,
    "max": 0.03,
-   "stdev": 0.001529
+   "stdev": 0.001564
   },
   "course_advantage": {
    "min": 0.01226,
-   "max": 0.29226,
-   "stdev": 0.056529
+   "max": 0.3064,
+   "stdev": 0.056309
   },
   "exhibition_score": {
    "min": 0.012,
    "max": 0.048,
-   "stdev": 0.008501
+   "stdev": 0.008348
   },
   "female_factor": {
-   "min": 0.01,
+   "min": 0.004,
    "max": 0.01,
-   "stdev": 0.0
+   "stdev": 0.000235
   },
   "global_win_rate": {
-   "min": 0.0013,
-   "max": 0.04248,
-   "stdev": 0.008887
+   "min": 0.00129,
+   "max": 0.04354,
+   "stdev": 0.008953
   },
   "grade_bonus": {
    "min": 0.0125,
    "max": 0.05,
-   "stdev": 0.011261
+   "stdev": 0.011276
   },
   "hist_waku_score": {
    "min": 0.0,
    "max": 0.09,
-   "stdev": 0.034328
+   "stdev": 0.034405
   },
   "local_win_rate": {
    "min": 0.0,
    "max": 0.07546,
-   "stdev": 0.009266
+   "stdev": 0.00925
   },
   "motor_2rate": {
    "min": 0.00968,
    "max": 0.05108,
-   "stdev": 0.005565
+   "stdev": 0.005377
   },
   "series_score": {
    "min": 0.01,
@@ -61,17 +61,17 @@
   },
   "st_score": {
    "min": 0.0,
-   "max": 0.138,
-   "stdev": 0.020714
+   "max": 0.142,
+   "stdev": 0.020901
   },
   "wall_score": {
    "min": -0.06,
    "max": 0.06,
-   "stdev": 0.02975
+   "stdev": 0.03011
   }
  },
  "input_rates": {
-  "comments": 0.1786,
+  "comments": 0.1889,
   "engine_report": 0.0,
   "exhibition": 0.0,
   "motor_stats": 1.0,
@@ -79,17 +79,16 @@
   "pitreport": 0.0,
   "player_review": 0.0,
   "player_stats": 1.0,
-  "tide": 0.7619,
-  "weather": 0.0,
+  "tide": 0.7889,
+  "weather": 0.0444,
   "weather_file": 1.0
  },
  "problems": [
-  "スコア項目 female_factor が定数（値 0.01）",
   "スコア項目 series_score が定数（値 0.01）",
-  "入力 weather の取得率が 0%（期待 50%以上）",
   "入力 exhibition の取得率が 0%（期待 50%以上）",
   "入力 odds の取得率が 0%（期待 40%以上）",
   "入力 pitreport の取得率が 0%（期待 20%以上）",
-  "風速が非ゼロのレースが 0% しかない（公式のHTML構造が変わった疑い）"
+  "入力 weather の取得率が 4%（期待 50%以上）",
+  "風速が非ゼロのレースが 4% しかない（公式のHTML構造が変わった疑い）"
  ]
 }
