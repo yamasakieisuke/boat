@@ -1,58 +1,58 @@
 {
- "generated_at": "2026-12-31T06:20:55",
- "date_from": "20261224",
- "date_to": "20261231",
- "races": 1104,
+ "generated_at": "2027-01-01T06:24:58",
+ "date_from": "20261225",
+ "date_to": "20270101",
+ "races": 1152,
  "score_components": {
   "boat_2rate": {
    "min": 0.0,
    "max": 0.02,
-   "stdev": 0.001956
+   "stdev": 0.001879
   },
   "comment_score": {
-   "min": 0.0042,
+   "min": 0.0033,
    "max": 0.03,
-   "stdev": 0.001579
+   "stdev": 0.001587
   },
   "course_advantage": {
    "min": 0.01226,
    "max": 0.3064,
-   "stdev": 0.05573
+   "stdev": 0.05531
   },
   "exhibition_score": {
    "min": 0.012,
    "max": 0.048,
-   "stdev": 0.008205
+   "stdev": 0.008077
   },
   "female_factor": {
    "min": 0.004,
    "max": 0.01,
-   "stdev": 0.000233
+   "stdev": 0.000228
   },
   "global_win_rate": {
    "min": 0.00129,
-   "max": 0.04384,
-   "stdev": 0.009018
+   "max": 0.044,
+   "stdev": 0.009055
   },
   "grade_bonus": {
    "min": 0.0125,
    "max": 0.05,
-   "stdev": 0.011302
+   "stdev": 0.011316
   },
   "hist_waku_score": {
    "min": 0.0,
    "max": 0.09,
-   "stdev": 0.034526
+   "stdev": 0.034714
   },
   "local_win_rate": {
    "min": 0.0,
-   "max": 0.07546,
-   "stdev": 0.009129
+   "max": 0.07537,
+   "stdev": 0.009016
   },
   "motor_2rate": {
-   "min": 0.00968,
+   "min": 0.0098,
    "max": 0.05108,
-   "stdev": 0.005231
+   "stdev": 0.005139
   },
   "series_score": {
    "min": 0.01,
@@ -62,16 +62,16 @@
   "st_score": {
    "min": 0.0,
    "max": 0.142,
-   "stdev": 0.021193
+   "stdev": 0.021291
   },
   "wall_score": {
    "min": -0.06,
    "max": 0.06,
-   "stdev": 0.030734
+   "stdev": 0.030449
   }
  },
  "input_rates": {
-  "comments": 0.1957,
+  "comments": 0.1875,
   "engine_report": 0.0,
   "exhibition": 0.0,
   "motor_stats": 1.0,
@@ -79,8 +79,8 @@
   "pitreport": 0.0,
   "player_review": 0.0,
   "player_stats": 1.0,
-  "tide": 0.8043,
-  "weather": 0.0435,
+  "tide": 0.8229,
+  "weather": 0.0417,
   "weather_file": 1.0
  },
  "problems": [
